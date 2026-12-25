@@ -249,6 +249,10 @@ footer{background:#101312;color:var(--on-dark-muted);padding:64px 0 calc(42px + 
 .foot-contact a{color:var(--on-dark);text-decoration:none;padding:3px 0;font-weight:600;min-height:44px;display:flex;align-items:center}
 .foot-contact a:hover{color:var(--sand-soft)}
 .foot-base{margin-top:46px;padding-top:24px;border-top:1px solid rgba(244,239,226,.14);display:grid;gap:8px;font-size:.88rem}
+.foot-credit{display:flex;flex-wrap:wrap;align-items:center;gap:2px 8px;margin-top:6px}
+.foot-credit a{display:inline-flex;align-items:center;gap:9px;min-height:44px;padding:4px 2px;color:var(--sand-soft);text-decoration:none;font-weight:700;letter-spacing:.08em}
+.foot-credit a:hover{color:#fff;text-decoration:underline;text-underline-offset:5px;text-decoration-color:var(--sand)}
+.foot-credit img{height:32px;width:auto;display:block}
 
 /* ---------- Lightbox ---------- */
 dialog.lightbox{border:0;padding:0;background:transparent;max-width:min(1100px,94vw);width:100%;color:var(--on-dark)}
