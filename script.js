@@ -80,9 +80,6 @@ es:{
  msgSubject:"Solicitud de presupuesto — San Nicolás Reformas",
  msgHello:"Hola, soy {name}. Quiero pedir presupuesto para una reforma.",
  msgService:"Tipo de trabajo",msgTown:"Localidad",msgPhone:"Teléfono",msgEmail:"Correo",msgProject:"Proyecto",
- footServices:"Reformas en Vigo y en toda Galicia",
-
- footProto:"Versión para aprobación, pendiente de publicación en www.san-nicolasreformas.com",
  footCredit:"Diseño y desarrollo:",
  required:"(obligatorio)",formGroupContact:"Tus datos",formGroupProject:"Tu proyecto",
  errName:"Escribe tu nombre.",errPhone:"Escribe tu teléfono o WhatsApp.",errEmail:"Revisa el correo: parece que falta algo.",
@@ -195,9 +192,6 @@ pt:{
  msgSubject:"Pedido de orçamento — San Nicolás Reformas",
  msgHello:"Olá, sou {name}. Quero pedir um orçamento para uma reforma.",
  msgService:"Tipo de trabalho",msgTown:"Localidade",msgPhone:"Telefone",msgEmail:"Email",msgProject:"Projeto",
- footServices:"Reformas em Vigo e em toda a Galiza",
-
- footProto:"Versão para aprovação, pendente de publicação em www.san-nicolasreformas.com",
  footCredit:"Design e desenvolvimento:",
  required:"(obrigatório)",formGroupContact:"Os seus dados",formGroupProject:"O seu projeto",
  errName:"Escreva o seu nome.",errPhone:"Escreva o seu telefone ou WhatsApp.",errEmail:"Reveja o email: parece faltar alguma coisa.",
@@ -310,9 +304,6 @@ en:{
  msgSubject:"Quote request — San Nicolás Reformas",
  msgHello:"Hello, I am {name}. I would like a quote for a renovation.",
  msgService:"Type of work",msgTown:"Town",msgPhone:"Phone",msgEmail:"Email",msgProject:"Project",
- footServices:"Renovations in Vigo and across Galicia",
-
- footProto:"Version for approval, pending publication at www.san-nicolasreformas.com",
  footCredit:"Design and development:",
  required:"(required)",formGroupContact:"Your details",formGroupProject:"Your project",
  errName:"Please enter your name.",errPhone:"Please enter your phone or WhatsApp.",errEmail:"Please check the email: something looks missing.",
