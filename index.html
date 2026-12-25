@@ -144,7 +144,7 @@
 
       <div class="svc-grid">
         <article class="svc wide">
-          <figure><img src="assets/salon-lujo.jpg" loading="lazy" data-i18n-attr="alt:altIntegral" alt="Salón elegante con suelo de madera"></figure>
+          <figure><img src="assets/salon-lujo.jpg" loading="lazy" data-i18n-attr="alt:altIntegral" alt="Salón elegante con suelo de madera"><span class="svc-arrow" aria-hidden="true">→</span></figure>
           <div class="svc-body">
             <span class="num">01</span>
             <h3 data-i18n="svc1">Reformas integrales</h3>
@@ -154,12 +154,12 @@
               <li data-i18n="svc1b">Suelos, paredes y techos renovados</li>
               <li data-i18n="svc1c">Acabados completos, listos para entrar a vivir</li>
             </ul>
-            <button class="link-btn" type="button" data-service="integral" data-i18n="svcCta">Pedir presupuesto de este servicio →</button>
+            <button class="link-btn" type="button" data-service="integral" ><span data-i18n="svcCta">Pedir presupuesto de este servicio</span><span class="arr" aria-hidden="true">→</span></button>
           </div>
         </article>
 
-        <article class="svc wide">
-          <figure><img src="assets/cocina-isla.jpg" loading="lazy" data-i18n-attr="alt:altKitchen" alt="Cocina moderna con isla central"></figure>
+        <article class="svc wide svc-dark">
+          <figure><img src="assets/cocina-isla.jpg" loading="lazy" data-i18n-attr="alt:altKitchen" alt="Cocina moderna con isla central"><span class="svc-arrow" aria-hidden="true">→</span></figure>
           <div class="svc-body">
             <span class="num">02</span>
             <h3 data-i18n="svc2">Reformas de cocinas y baños</h3>
@@ -169,37 +169,37 @@
               <li data-i18n="svc2b">Baños con ducha, bañera y sanitarios nuevos</li>
               <li data-i18n="svc2c">Alicatados, suelos y revestimientos</li>
             </ul>
-            <button class="link-btn" type="button" data-service="cocina-bano" data-i18n="svcCta">Pedir presupuesto de este servicio →</button>
+            <button class="link-btn" type="button" data-service="cocina-bano" ><span data-i18n="svcCta">Pedir presupuesto de este servicio</span><span class="arr" aria-hidden="true">→</span></button>
           </div>
         </article>
 
         <article class="svc">
-          <figure><img src="assets/enlucido-pared.jpg" loading="lazy" data-i18n-attr="alt:altMasonry" alt="Trabajador alisando una pared interior durante una reforma"></figure>
+          <figure><img src="assets/enlucido-pared.jpg" loading="lazy" data-i18n-attr="alt:altMasonry" alt="Trabajador alisando una pared interior durante una reforma"><span class="svc-arrow" aria-hidden="true">→</span></figure>
           <div class="svc-body">
             <span class="num">03</span>
             <h3 data-i18n="svc3">Albañilería y acabados</h3>
             <p data-i18n="svc3Text">La parte que no se ve en las fotos pero que decide si una reforma queda bien: paredes derechas, suelos nivelados y remates limpios en cada encuentro.</p>
-            <button class="link-btn" type="button" data-service="albanileria" data-i18n="svcCta">Pedir presupuesto de este servicio →</button>
+            <button class="link-btn" type="button" data-service="albanileria" ><span data-i18n="svcCta">Pedir presupuesto de este servicio</span><span class="arr" aria-hidden="true">→</span></button>
           </div>
         </article>
 
-        <article class="svc">
-          <figure><img src="assets/cocina-comedor.jpg" loading="lazy" data-i18n-attr="alt:altRehab" alt="Cocina abierta al comedor"></figure>
+        <article class="svc svc-olive">
+          <figure><img src="assets/cocina-comedor.jpg" loading="lazy" data-i18n-attr="alt:altRehab" alt="Cocina abierta al comedor"><span class="svc-arrow" aria-hidden="true">→</span></figure>
           <div class="svc-body">
             <span class="num">04</span>
             <h3 data-i18n="svc4">Rehabilitación y mejoras de inmuebles</h3>
             <p data-i18n="svc4Text">Pisos y casas que llevan años sin tocarse, o que acabas de comprar y quieres poner a tu gusto. Valoramos el estado del inmueble y te proponemos qué merece la pena renovar.</p>
-            <button class="link-btn" type="button" data-service="rehabilitacion" data-i18n="svcCta">Pedir presupuesto de este servicio →</button>
+            <button class="link-btn" type="button" data-service="rehabilitacion" ><span data-i18n="svcCta">Pedir presupuesto de este servicio</span><span class="arr" aria-hidden="true">→</span></button>
           </div>
         </article>
 
         <article class="svc">
-          <figure><img src="assets/pintura-pared.jpg" loading="lazy" data-i18n-attr="alt:altSpecific" alt="Trabajador pintando una pared con rodillo"></figure>
+          <figure><img src="assets/pintura-pared.jpg" loading="lazy" data-i18n-attr="alt:altSpecific" alt="Trabajador pintando una pared con rodillo"><span class="svc-arrow" aria-hidden="true">→</span></figure>
           <div class="svc-body">
             <span class="num">05</span>
             <h3 data-i18n="svc5">Servicios específicos de reforma</h3>
             <p data-i18n="svc5Text">No todo es una reforma completa. Si necesitas un trabajo concreto —una estancia, un suelo, una pared— también lo valoramos y te damos precio.</p>
-            <button class="link-btn" type="button" data-service="especificos" data-i18n="svcCta">Pedir presupuesto de este servicio →</button>
+            <button class="link-btn" type="button" data-service="especificos" ><span data-i18n="svcCta">Pedir presupuesto de este servicio</span><span class="arr" aria-hidden="true">→</span></button>
           </div>
         </article>
       </div>
@@ -334,29 +334,34 @@
       <form id="quote-form" novalidate>
         <h3 data-i18n="formTitle">Solicitud de presupuesto</h3>
         <p class="sub" data-i18n="formSub">Rellena los datos y elige cómo enviarla: por WhatsApp o por correo. Se abrirá tu aplicación con el mensaje ya escrito.</p>
+        <h4 class="form-group" data-i18n="formGroupContact">Tus datos</h4>
         <div class="field-row">
           <div class="field">
-            <label for="f-nombre" data-i18n="formName">Nombre</label>
-            <input id="f-nombre" name="nombre" type="text" autocomplete="name" required data-i18n-attr="placeholder:formNamePh" placeholder="Tu nombre">
+            <label for="f-nombre"><span data-i18n="formName">Nombre</span> <span class="req" data-i18n="required">(obligatorio)</span></label>
+            <input id="f-nombre" name="nombre" type="text" autocomplete="name" required aria-describedby="err-nombre" data-i18n-attr="placeholder:formNamePh" placeholder="Tu nombre">
+            <small class="field-error" id="err-nombre" data-i18n="errName" hidden>Escribe tu nombre.</small>
           </div>
           <div class="field">
-            <label for="f-telefono" data-i18n="formPhone">Teléfono / WhatsApp</label>
-            <input id="f-telefono" name="telefono" type="tel" autocomplete="tel" required placeholder="600 000 000">
+            <label for="f-telefono"><span data-i18n="formPhone">Teléfono / WhatsApp</span> <span class="req" data-i18n="required">(obligatorio)</span></label>
+            <input id="f-telefono" name="telefono" type="tel" autocomplete="tel" inputmode="tel" required aria-describedby="err-telefono" placeholder="600 000 000">
+            <small class="field-error" id="err-telefono" data-i18n="errPhone" hidden>Escribe tu teléfono o WhatsApp.</small>
           </div>
         </div>
         <div class="field-row">
           <div class="field">
             <label for="f-email"><span data-i18n="formEmail">Correo electrónico</span> <span class="opt" data-i18n="optional">(opcional)</span></label>
-            <input id="f-email" name="email" type="email" autocomplete="email" data-i18n-attr="placeholder:formEmailPh" placeholder="tu@correo.com">
+            <input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" aria-describedby="err-email" data-i18n-attr="placeholder:formEmailPh" placeholder="tu@correo.com">
+            <small class="field-error" id="err-email" data-i18n="errEmail" hidden>Revisa el correo: parece que falta algo.</small>
           </div>
           <div class="field">
             <label for="f-localidad"><span data-i18n="formTown">Localidad</span> <span class="opt" data-i18n="optional">(opcional)</span></label>
             <input id="f-localidad" name="localidad" type="text" autocomplete="address-level2" placeholder="Vigo">
           </div>
         </div>
+        <h4 class="form-group" data-i18n="formGroupProject">Tu proyecto</h4>
         <div class="field">
-          <label for="f-servicio" data-i18n="formService">Tipo de trabajo</label>
-          <select id="f-servicio" name="servicio" required>
+          <label for="f-servicio"><span data-i18n="formService">Tipo de trabajo</span> <span class="req" data-i18n="required">(obligatorio)</span></label>
+          <select id="f-servicio" name="servicio" required aria-describedby="err-servicio">
             <option value="" data-i18n="formServicePh">Selecciona un servicio…</option>
             <option value="integral" data-i18n="svc1">Reformas integrales</option>
             <option value="cocina-bano" data-i18n="svc2">Reformas de cocinas y baños</option>
@@ -365,10 +370,12 @@
             <option value="especificos" data-i18n="svc5">Servicios específicos de reforma</option>
             <option value="varios" data-i18n="formServiceOther">Varios / no lo tengo claro</option>
           </select>
+          <small class="field-error" id="err-servicio" data-i18n="errService" hidden>Selecciona el tipo de trabajo.</small>
         </div>
         <div class="field">
-          <label for="f-mensaje" data-i18n="formMessage">Cuéntanos tu proyecto</label>
-          <textarea id="f-mensaje" name="mensaje" required data-i18n-attr="placeholder:formMessagePh" placeholder="Por ejemplo: quiero renovar la cocina y el baño de mi piso en Vigo…"></textarea>
+          <label for="f-mensaje"><span data-i18n="formMessage">Cuéntanos tu proyecto</span> <span class="req" data-i18n="required">(obligatorio)</span></label>
+          <textarea id="f-mensaje" name="mensaje" required aria-describedby="err-mensaje" data-i18n-attr="placeholder:formMessagePh" placeholder="Por ejemplo: quiero renovar la cocina y el baño de mi piso en Vigo…"></textarea>
+          <small class="field-error" id="err-mensaje" data-i18n="errMessage" hidden>Cuéntanos brevemente qué quieres renovar.</small>
         </div>
         <div class="form-actions">
           <button class="btn btn-wa" type="submit" data-channel="whatsapp">
@@ -407,13 +414,56 @@
       </div>
     </div>
     <div class="foot-base">
-      <span>© <span id="year">2026</span> San Nicolás Reformas, S.L. — <span data-i18n="footServices">Reformas en Vigo y en toda Galicia</span></span>
-      <span data-i18n="footPhotos">Fotografías de interiores: Pexels (Max Vakhtbovych, Roshan Patel), Unsplash y Pxhere.</span>
+      <span>San Nicolás Reformas, S.L. — <span data-i18n="footServices">Reformas en Vigo y en toda Galicia</span></span>
       <span data-i18n="footProto">Versión para aprobación, pendiente de publicación en www.san-nicolasreformas.com</span>
-      <span class="foot-credit"><span data-i18n="footCredit">Diseño y desarrollo:</span> <a class="notranslate" href="https://github.com/xx7rg" target="_blank" rel="noopener" translate="no"><img src="assets/x7rg-logo.png" alt="" width="25" height="32" loading="lazy" decoding="async"><span>x7rG ENTERPRISE</span></a></span>
+    </div>
+  </div>
+  <div class="foot-final">
+    <div class="wrap">
+      <div class="foot-final-top">
+        <p class="foot-copy">© <span id="year">2026</span> San Nicolás Reformas, S.L. <span data-i18n="footRights">Todos los derechos reservados.</span></p>
+        <p class="foot-legal-links">
+          <button type="button" class="legal-link" data-legal="legal" data-i18n="legalLink">Aviso legal</button><span aria-hidden="true">·</span>
+          <button type="button" class="legal-link" data-legal="privacy" data-i18n="privacyLink">Política de privacidad</button><span aria-hidden="true">·</span>
+          <span data-i18n="footPlace">Vigo, España</span>
+        </p>
+      </div>
+      <div class="foot-final-credit">
+        <span class="foot-credit"><span data-i18n="footCredit">Diseño y desarrollo:</span> <a class="notranslate" href="https://github.com/xx7rg" target="_blank" rel="noopener" translate="no"><img src="assets/x7rg-logo.png" alt="" width="25" height="32" loading="lazy" decoding="async"><span>x7rG ENTERPRISE</span></a></span>
+        <span class="foot-photos" data-i18n="footPhotos">Fotografías de interiores: Pexels (Max Vakhtbovych, Roshan Patel), Unsplash y Pxhere.</span>
+      </div>
     </div>
   </div>
 </footer>
+
+<dialog class="legal-modal" id="legal-modal" data-i18n-attr="aria-label:legalLink" aria-label="Aviso legal">
+  <div class="legal-head">
+    <h3 data-i18n="legalTitle">Aviso legal</h3>
+    <button type="button" class="lb-btn legal-close" data-i18n-attr="aria-label:close" aria-label="Cerrar">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+  </div>
+  <div class="legal-body">
+    <p data-i18n="legalBody1">Este sitio web pertenece a San Nicolás Reformas, S.L., con dirección en C/ Marqués de Valladares Nº 13, 1º, 36201 Vigo (España).</p>
+    <p data-i18n="legalBody2">Contacto: teléfono y WhatsApp 649 223 529 · san.nicolas.sl@gmail.com.</p>
+    <p data-i18n="legalBody3">Los contenidos de este sitio tienen carácter informativo. Para confirmar servicios, disponibilidad y presupuesto, contacta directamente con la empresa.</p>
+  </div>
+</dialog>
+
+<dialog class="legal-modal" id="privacy-modal" data-i18n-attr="aria-label:privacyLink" aria-label="Política de privacidad">
+  <div class="legal-head">
+    <h3 data-i18n="privacyTitle">Política de privacidad</h3>
+    <button type="button" class="lb-btn legal-close" data-i18n-attr="aria-label:close" aria-label="Cerrar">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+  </div>
+  <div class="legal-body">
+    <p data-i18n="privacyBody1">Este sitio no guarda los datos del formulario en ningún servidor: al enviar, se prepara un mensaje en tu propio WhatsApp o aplicación de correo, y eres tú quien decide enviarlo.</p>
+    <p data-i18n="privacyBody2">No utilizamos cookies de rastreo ni herramientas de análisis que identifiquen a los visitantes.</p>
+    <p data-i18n="privacyBody3">La tipografía se carga desde Google Fonts, que puede recibir tu dirección IP al servir los archivos de fuente.</p>
+    <p data-i18n="privacyBody4">Si nos escribes por WhatsApp, teléfono o correo, usaremos tus datos solo para responder a tu solicitud y preparar tu presupuesto.</p>
+  </div>
+</dialog>
 
 <div class="mobile-bar" data-i18n-attr="aria-label:quickActions" aria-label="Acciones rápidas">
   <a class="btn btn-wa" data-wa href="https://wa.me/34649223529" target="_blank" rel="noopener">WhatsApp</a>

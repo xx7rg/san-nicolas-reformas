@@ -34,7 +34,7 @@ es:{
  svc5:"Servicios específicos de reforma",svc5Text:"No todo es una reforma completa. Si necesitas un trabajo concreto —una estancia, un suelo, una pared— también lo valoramos y te damos precio.",
  svc5a:"Trabajos puntuales en una sola estancia",svc5b:"Renovación de suelos y paredes",svc5c:"Mejoras concretas según el estado del espacio",
  altSpecific:"Trabajador pintando una pared con rodillo",
- svcCta:"Pedir presupuesto de este servicio →",
+ svcCta:"Pedir presupuesto de este servicio",
  servicesNote:"¿No sabes en qué servicio encaja tu proyecto? Escríbenos y lo vemos contigo.",
  secAboutIndex:"Sobre nosotros",secAboutTitle:"Una empresa de Vigo, trato directo",
  secAboutIntro:"San Nicolás Reformas, S.L. trabaja para clientes particulares en Vigo y en el resto de Galicia. Cuando nos llamas o nos escribes, hablas directamente con nosotros: te escuchamos, vemos tu caso y te preparamos un presupuesto claro antes de empezar.",
@@ -84,6 +84,20 @@ es:{
  footPhotos:"Fotografías de interiores: Pexels (Max Vakhtbovych, Roshan Patel), Unsplash y Pxhere.",
  footProto:"Versión para aprobación, pendiente de publicación en www.san-nicolasreformas.com",
  footCredit:"Diseño y desarrollo:",
+ required:"(obligatorio)",formGroupContact:"Tus datos",formGroupProject:"Tu proyecto",
+ errName:"Escribe tu nombre.",errPhone:"Escribe tu teléfono o WhatsApp.",errEmail:"Revisa el correo: parece que falta algo.",
+ errService:"Selecciona el tipo de trabajo.",errMessage:"Cuéntanos brevemente qué quieres renovar.",
+ formSending:"Preparando…",formDone:"¡Listo!",
+ footRights:"Todos los derechos reservados.",legalLink:"Aviso legal",privacyLink:"Política de privacidad",footPlace:"Vigo, España",
+ legalTitle:"Aviso legal",
+ legalBody1:"Este sitio web pertenece a San Nicolás Reformas, S.L., con dirección en C/ Marqués de Valladares Nº 13, 1º, 36201 Vigo (España).",
+ legalBody2:"Contacto: teléfono y WhatsApp 649 223 529 · san.nicolas.sl@gmail.com.",
+ legalBody3:"Los contenidos de este sitio tienen carácter informativo. Para confirmar servicios, disponibilidad y presupuesto, contacta directamente con la empresa.",
+ privacyTitle:"Política de privacidad",
+ privacyBody1:"Este sitio no guarda los datos del formulario en ningún servidor: al enviar, se prepara un mensaje en tu propio WhatsApp o aplicación de correo, y eres tú quien decide enviarlo.",
+ privacyBody2:"No utilizamos cookies de rastreo ni herramientas de análisis que identifiquen a los visitantes.",
+ privacyBody3:"La tipografía se carga desde Google Fonts, que puede recibir tu dirección IP al servir los archivos de fuente.",
+ privacyBody4:"Si nos escribes por WhatsApp, teléfono o correo, usaremos tus datos solo para responder a tu solicitud y preparar tu presupuesto.",
  ctaShort:"Presupuesto",ctaHero:"Solicita tu presupuesto",heroTagline:"Transformamos tu vivienda, mejoramos tu día a día",strip1:"Reformas integrales",strip2:"Cocinas y baños",strip3:"Albañilería y acabados",strip4:"Rehabilitación de inmuebles",strip5:"Trabajos específicos",whyTitle:"¿Por qué elegirnos?",whyCta:"Habla con nosotros",talkTitle:"¿Hablamos?",
  journeyLabel:"Presentación de San Nicolás Reformas",journeyScroll:"Desliza para descubrir",railWord:"Reforma",
  sceneName1:"Inicio",sceneName6:"Tu casa renovada",
@@ -127,7 +141,7 @@ pt:{
  svc5:"Serviços específicos de reforma",svc5Text:"Nem tudo é uma reforma completa. Se precisa de um trabalho concreto — uma divisão, um pavimento, uma parede — também o avaliamos e damos-lhe preço.",
  svc5a:"Trabalhos pontuais numa só divisão",svc5b:"Renovação de pavimentos e paredes",svc5c:"Melhorias concretas conforme o estado do espaço",
  altSpecific:"Trabalhador a pintar uma parede com rolo",
- svcCta:"Pedir orçamento deste serviço →",
+ svcCta:"Pedir orçamento deste serviço",
  servicesNote:"Não sabe em que serviço encaixa o seu projeto? Escreva-nos e vemos consigo.",
  secAboutIndex:"Sobre nós",secAboutTitle:"Uma empresa de Vigo, atendimento direto",
  secAboutIntro:"A San Nicolás Reformas, S.L. trabalha para clientes particulares em Vigo e no resto da Galiza. Quando nos liga ou escreve, fala diretamente connosco: ouvimo-lo, vemos o seu caso e preparamos-lhe um orçamento claro antes de começar.",
@@ -177,6 +191,20 @@ pt:{
  footPhotos:"Fotografias de interiores: Pexels (Max Vakhtbovych, Roshan Patel), Unsplash e Pxhere.",
  footProto:"Versão para aprovação, pendente de publicação em www.san-nicolasreformas.com",
  footCredit:"Design e desenvolvimento:",
+ required:"(obrigatório)",formGroupContact:"Os seus dados",formGroupProject:"O seu projeto",
+ errName:"Escreva o seu nome.",errPhone:"Escreva o seu telefone ou WhatsApp.",errEmail:"Reveja o email: parece faltar alguma coisa.",
+ errService:"Selecione o tipo de trabalho.",errMessage:"Conte-nos brevemente o que quer renovar.",
+ formSending:"A preparar…",formDone:"Pronto!",
+ footRights:"Todos os direitos reservados.",legalLink:"Aviso legal",privacyLink:"Política de privacidade",footPlace:"Vigo, Espanha",
+ legalTitle:"Aviso legal",
+ legalBody1:"Este site pertence à San Nicolás Reformas, S.L., com morada em C/ Marqués de Valladares Nº 13, 1º, 36201 Vigo (Espanha).",
+ legalBody2:"Contacto: telefone e WhatsApp 649 223 529 · san.nicolas.sl@gmail.com.",
+ legalBody3:"Os conteúdos deste site têm caráter informativo. Para confirmar serviços, disponibilidade e orçamento, contacte diretamente a empresa.",
+ privacyTitle:"Política de privacidade",
+ privacyBody1:"Este site não guarda os dados do formulário em nenhum servidor: ao enviar, é preparada uma mensagem no seu próprio WhatsApp ou aplicação de email, e é você quem decide enviá-la.",
+ privacyBody2:"Não utilizamos cookies de rastreio nem ferramentas de análise que identifiquem os visitantes.",
+ privacyBody3:"A tipografia é carregada a partir do Google Fonts, que pode receber o seu endereço IP ao servir os ficheiros da fonte.",
+ privacyBody4:"Se nos escrever por WhatsApp, telefone ou email, usaremos os seus dados apenas para responder ao seu pedido e preparar o seu orçamento.",
  ctaShort:"Orçamento",ctaHero:"Peça o seu orçamento",heroTagline:"Transformamos a sua casa, melhoramos o seu dia a dia",strip1:"Reformas integrais",strip2:"Cozinhas e casas de banho",strip3:"Alvenaria e acabamentos",strip4:"Reabilitação de imóveis",strip5:"Trabalhos específicos",whyTitle:"Porquê escolher-nos?",whyCta:"Fale connosco",talkTitle:"Falamos?",
  journeyLabel:"Apresentação da San Nicolás Reformas",journeyScroll:"Deslize para descobrir",railWord:"Reforma",
  sceneName1:"Início",sceneName6:"A sua casa renovada",
@@ -220,7 +248,7 @@ en:{
  svc5:"Specific renovation jobs",svc5Text:"Not everything is a full renovation. If you need one specific job — a room, a floor, a wall — we will assess it and give you a price.",
  svc5a:"One-off jobs in a single room",svc5b:"Floor and wall renewal",svc5c:"Specific improvements based on the space's condition",
  altSpecific:"Worker painting a wall with a roller",
- svcCta:"Request a quote for this service →",
+ svcCta:"Request a quote for this service",
  servicesNote:"Not sure which service fits your project? Write to us and we will look at it with you.",
  secAboutIndex:"About us",secAboutTitle:"A Vigo company you deal with directly",
  secAboutIntro:"San Nicolás Reformas, S.L. works for private clients in Vigo and the rest of Galicia. When you call or write to us, you speak directly with us: we listen, look at your case and prepare a clear quote before starting.",
@@ -270,6 +298,20 @@ en:{
  footPhotos:"Interior photographs: Pexels (Max Vakhtbovych, Roshan Patel), Unsplash and Pxhere.",
  footProto:"Version for approval, pending publication at www.san-nicolasreformas.com",
  footCredit:"Design and development:",
+ required:"(required)",formGroupContact:"Your details",formGroupProject:"Your project",
+ errName:"Please enter your name.",errPhone:"Please enter your phone or WhatsApp.",errEmail:"Please check the email: something looks missing.",
+ errService:"Please select the type of work.",errMessage:"Briefly tell us what you want to renovate.",
+ formSending:"Preparing…",formDone:"Done!",
+ footRights:"All rights reserved.",legalLink:"Legal notice",privacyLink:"Privacy policy",footPlace:"Vigo, Spain",
+ legalTitle:"Legal notice",
+ legalBody1:"This website belongs to San Nicolás Reformas, S.L., located at C/ Marqués de Valladares Nº 13, 1º, 36201 Vigo (Spain).",
+ legalBody2:"Contact: phone and WhatsApp 649 223 529 · san.nicolas.sl@gmail.com.",
+ legalBody3:"The contents of this site are for information only. To confirm services, availability and pricing, please contact the company directly.",
+ privacyTitle:"Privacy policy",
+ privacyBody1:"This site does not store form data on any server: when you send, a message is prepared in your own WhatsApp or email app, and you decide whether to send it.",
+ privacyBody2:"We do not use tracking cookies or analytics tools that identify visitors.",
+ privacyBody3:"The typeface is loaded from Google Fonts, which may receive your IP address when serving the font files.",
+ privacyBody4:"If you write to us by WhatsApp, phone or email, we will use your details only to reply to your request and prepare your quote.",
  ctaShort:"Get a quote",ctaHero:"Request your quote",heroTagline:"We transform your home and improve your everyday life",strip1:"Full renovations",strip2:"Kitchens and bathrooms",strip3:"Masonry and finishes",strip4:"Property rehabilitation",strip5:"Specific jobs",whyTitle:"Why choose us?",whyCta:"Talk to us",talkTitle:"Shall we talk?",
  journeyLabel:"San Nicolás Reformas introduction",journeyScroll:"Scroll to discover",railWord:"Renovation",
  sceneName1:"Home",sceneName6:"Your home, renewed",
@@ -323,6 +365,8 @@ var lbCounter = document.getElementById("lb-counter");
 var lbIndex = 0, lastTrigger = null;
 
 function renderLightbox(){
+  lbImg.classList.add("lb-swap");
+  window.setTimeout(function(){ lbImg.classList.remove("lb-swap"); }, 60);
   var btn = galButtons[lbIndex];
   var img = btn.querySelector("img");
   lbImg.src = img.getAttribute("src");
@@ -363,6 +407,36 @@ document.querySelectorAll("[data-service]").forEach(function(btn){
 /* Formulario: prepara el mensaje y lo abre en WhatsApp o en el correo */
 var form = document.getElementById("quote-form");
 var status = document.getElementById("form-status");
+var ICON_OK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>';
+var ICON_ERR = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></svg>';
+function setStatus(kind, text){
+  status.className = kind + " show";
+  status.innerHTML = (kind === "ok" ? ICON_OK : ICON_ERR) + "<span></span>";
+  status.querySelector("span").textContent = text;
+}
+var fieldRules = [
+  {id:"f-nombre", err:"err-nombre", test:function(v){ return v.length > 0; }},
+  {id:"f-telefono", err:"err-telefono", test:function(v){ return v.replace(/[^0-9]/g,"").length >= 6; }},
+  {id:"f-email", err:"err-email", test:function(v){ return v === "" || /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v); }},
+  {id:"f-servicio", err:"err-servicio", test:function(v){ return v.length > 0; }},
+  {id:"f-mensaje", err:"err-mensaje", test:function(v){ return v.length > 0; }}
+];
+function checkField(rule, showError){
+  var el = document.getElementById(rule.id);
+  var err = document.getElementById(rule.err);
+  var ok = rule.test(el.value.trim());
+  el.setAttribute("aria-invalid", ok ? "false" : "true");
+  if(err) err.hidden = ok || !showError;
+  var wrap = el.closest(".field");
+  if(wrap) wrap.classList.toggle("is-valid", ok && el.value.trim() !== "");
+  return ok;
+}
+fieldRules.forEach(function(rule){
+  var el = document.getElementById(rule.id);
+  el.addEventListener("input", function(){ checkField(rule, el.getAttribute("aria-invalid") === "true"); });
+  el.addEventListener("change", function(){ checkField(rule, false); });
+  el.addEventListener("blur", function(){ if(el.value.trim()) checkField(rule, true); });
+});
 form.addEventListener("submit", function(ev){
   ev.preventDefault();
   var channel = (ev.submitter && ev.submitter.getAttribute("data-channel")) || "whatsapp";
@@ -372,14 +446,13 @@ form.addEventListener("submit", function(ev){
   var town = document.getElementById("f-localidad").value.trim();
   var service = serviceSelect.value;
   var message = document.getElementById("f-mensaje").value.trim();
-  var valid = name && phone && service && message;
-  ["f-nombre","f-telefono","f-servicio","f-mensaje"].forEach(function(id){
-    var el = document.getElementById(id);
-    el.setAttribute("aria-invalid", el.value.trim() ? "false" : "true");
+  var firstBad = null, allOk = true;
+  fieldRules.forEach(function(rule){
+    if(!checkField(rule, true)){ allOk = false; if(!firstBad) firstBad = document.getElementById(rule.id); }
   });
-  if(!valid){
-    status.textContent = t("formError");
-    status.className = "err";
+  if(!allOk){
+    setStatus("err", t("formError"));
+    if(firstBad) firstBad.focus({preventScroll:false});
     return;
   }
   var serviceLabel = serviceSelect.options[serviceSelect.selectedIndex].textContent;
@@ -392,15 +465,38 @@ form.addEventListener("submit", function(ev){
   if(email) lines.push(t("msgEmail") + ": " + email);
   lines.push("", t("msgProject") + ":", message);
   var body = lines.join("\n");
-  status.className = "ok";
+  /* Feedback: estado de envio -> feito, sem fingir envio por servidor.
+     A abertura é imediata (gesto do utilizador) para não ser bloqueada. */
+  var btn = ev.submitter;
+  var label = btn ? btn.querySelector("span[data-i18n]") : null;
+  var allBtns = form.querySelectorAll(".form-actions .btn");
+  if(btn){
+    btn.classList.add("is-sending");
+    if(label) label.textContent = t("formSending");
+    allBtns.forEach(function(b){ b.disabled = true; });
+  }
   if(channel === "email"){
-    status.textContent = t("formOkEmail");
+    setStatus("ok", t("formOkEmail"));
     window.location.href = "mailto:san.nicolas.sl@gmail.com?subject=" +
       encodeURIComponent(t("msgSubject")) + "&body=" + encodeURIComponent(body);
   } else {
-    status.textContent = t("formOkWa");
+    setStatus("ok", t("formOkWa"));
     window.open("https://wa.me/34649223529?text=" + encodeURIComponent(body), "_blank", "noopener");
   }
+  window.setTimeout(function(){
+    if(btn){
+      btn.classList.remove("is-sending");
+      btn.classList.add("is-done");
+      if(label) label.textContent = t("formDone");
+    }
+    window.setTimeout(function(){
+      if(btn){
+        btn.classList.remove("is-done");
+        if(label) label.textContent = t(label.getAttribute("data-i18n"));
+      }
+      allBtns.forEach(function(b){ b.disabled = false; });
+    }, 2200);
+  }, 700);
 });
 
 /* Apertura en vídeo: tour controlado SOLO por el scroll (sin autoplay) */
@@ -535,6 +631,123 @@ form.addEventListener("submit", function(ev){
     }, {rootMargin:"20% 0px"}).observe(journey);
   }
   wake();
+})();
+
+/* ---------- Motion design discreto + modais legais ---------- */
+(function(){
+  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+  /* Modais legais (aviso legal / privacidade) */
+  var lastLegalTrigger = null;
+  document.querySelectorAll("[data-legal]").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var dlg = document.getElementById(btn.getAttribute("data-legal") + "-modal");
+      if(!dlg) return;
+      lastLegalTrigger = btn;
+      if(typeof dlg.showModal === "function") dlg.showModal();
+      var closeBtn = dlg.querySelector(".legal-close");
+      if(closeBtn) closeBtn.focus();
+    });
+  });
+  document.querySelectorAll(".legal-modal").forEach(function(dlg){
+    dlg.querySelector(".legal-close").addEventListener("click", function(){ dlg.close(); });
+    dlg.addEventListener("click", function(ev){ if(ev.target === dlg) dlg.close(); });
+    dlg.addEventListener("close", function(){ if(lastLegalTrigger) lastLegalTrigger.focus(); });
+  });
+
+  if(reduced.matches || !("IntersectionObserver" in window)) return;
+  document.documentElement.classList.add("js-motion");
+
+  function tag(selector, stagger){
+    document.querySelectorAll(selector).forEach(function(el, i){
+      el.setAttribute("data-reveal", "");
+      if(stagger) el.style.setProperty("--d", (Math.min(i, 7) * 0.09).toFixed(2) + "s");
+    });
+  }
+  tag(".strip button", true);
+  tag(".sec-head > div, .sec-head .intro");
+  tag(".svc", true);
+  tag(".why-copy .kicker, .why-copy .intro, .why-cta");
+  tag(".why li", true);
+  tag(".step", true);
+  tag(".gal-title, .gal-intro");
+  tag(".gal-item", true);
+  tag(".contact .kicker, .contact .intro, .area");
+  tag(".contact-rows > *", true);
+  tag(".services-note");
+  tag("#quote-form");
+  tag(".foot-final-top, .foot-final-credit");
+  document.querySelectorAll(".sec-head h2, .why-copy h2, .gal-title h2, .contact h2, #quote-form h3")
+    .forEach(function(el){ el.classList.add("mask-title"); });
+  document.querySelectorAll(".svc figure, .gal-item button, .why-photo")
+    .forEach(function(el, i){
+      el.setAttribute("data-img-reveal", "");
+      el.style.setProperty("--d", (Math.min(i % 4, 3) * 0.08).toFixed(2) + "s");
+    });
+
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if(entry.isIntersecting){
+        entry.target.classList.add("in");
+        io.unobserve(entry.target);
+      }
+    });
+  }, {threshold: 0.05, rootMargin: "0px 0px 16% 0px"});
+  document.querySelectorAll("[data-reveal], [data-img-reveal], .mask-title, .kicker")
+    .forEach(function(el){ io.observe(el); });
+  /* Rede de segurança: nada fica escondido se algo falhar */
+  window.setInterval(function(){
+    document.querySelectorAll("[data-reveal]:not(.in), [data-img-reveal]:not(.in), .mask-title:not(.in)")
+      .forEach(function(el){
+        var r = el.getBoundingClientRect();
+        if(r.top < window.innerHeight * 1.05 && r.bottom > 0) el.classList.add("in");
+      });
+  }, 1200);
+
+  /* Nav: realce da secção visível */
+  var navMap = {inicio:"#inicio", servicios:"#servicios", "sobre-nosotros":"#sobre-nosotros", presupuesto:"#contacto"};
+  var navIO = new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if(!entry.isIntersecting) return;
+      var href = navMap[entry.target.id];
+      document.querySelectorAll("nav.main a, .nav-mobile a").forEach(function(a){
+        var on = a.getAttribute("href") === href;
+        a.classList.toggle("nav-on", on);
+        if(on) a.setAttribute("aria-current", "true"); else a.removeAttribute("aria-current");
+      });
+    });
+  }, {rootMargin: "-38% 0px -55% 0px"});
+  ["inicio","servicios","sobre-nosotros","presupuesto"].forEach(function(id){
+    var el = document.getElementById(id);
+    if(el) navIO.observe(el);
+  });
+
+  /* Parallax discreto: só desktop com rato, poucos px, rAF */
+  var fine = window.matchMedia("(hover: hover) and (pointer: fine) and (min-width: 901px)");
+  var pxEls = [];
+  var whyImg = document.querySelector(".why-photo img");
+  if(whyImg) pxEls.push({el: whyImg, amt: 26});
+  var contactBg = document.querySelector(".contact-bg");
+  if(contactBg) pxEls.push({el: contactBg, amt: 18});
+  var pxRaf = null;
+  function pxUpdate(){
+    pxRaf = null;
+    if(!fine.matches) return;
+    var vh = window.innerHeight;
+    pxEls.forEach(function(item){
+      var r = item.el.parentElement.getBoundingClientRect();
+      if(r.bottom < 0 || r.top > vh) return;
+      var progress = (r.top + r.height / 2 - vh / 2) / vh; /* -0.5..0.5 aprox */
+      var y = Math.max(-item.amt, Math.min(item.amt, -progress * item.amt * 1.6));
+      item.el.style.transform = "translateY(" + y.toFixed(1) + "px)";
+    });
+  }
+  function pxWake(){ if(pxRaf === null) pxRaf = window.requestAnimationFrame(pxUpdate); }
+  if(pxEls.length){
+    window.addEventListener("scroll", pxWake, {passive: true});
+    window.addEventListener("resize", pxWake);
+    pxWake();
+  }
 })();
 
 document.getElementById("year").textContent = new Date().getFullYear();
