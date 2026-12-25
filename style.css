@@ -852,3 +852,29 @@ section{padding:118px 0}
 @media (prefers-reduced-motion:reduce){.svc .link-btn .arr{transition:none}}
 #quote-form{scroll-margin-top:calc(var(--header-h) + 18px)}
 @media (max-width:1100px){#quote-form{scroll-margin-top:150px}}
+
+/* ============================================================
+   FAVICON + HERO: frase abaixo do nome da empresa (coluna
+   esquerda) e texto principal subido na coluna direita.
+   ============================================================ */
+@media (min-width:901px){
+  .journey-open{grid-template-areas:"kicker kicker" "title lead" "tag lead";
+    align-content:center;
+    padding-top:clamp(24px,4vh,48px);
+    padding-bottom:clamp(76px,10vh,112px)}
+  .journey-open h1{grid-area:title;align-self:start;
+    font-size:clamp(3.2rem,min(8.2vw,13vh),7.6rem)}
+  .journey-open .tagline{grid-area:tag;align-self:start;
+    margin-top:clamp(16px,2.6vh,26px);max-width:24ch;
+    font-size:clamp(1.35rem,min(2vw,3.4vh),1.9rem);line-height:1.25}
+  .journey-open .lead{grid-area:lead;align-self:start;
+    margin-top:clamp(6px,1.2vh,14px);max-width:42ch}
+}
+@media (min-width:1920px){
+  .journey-open h1{font-size:clamp(3.2rem,min(7vw,13vh),7.8rem)}
+}
+@media (max-width:900px){
+  .journey-open{justify-content:center;padding-top:56px;padding-bottom:88px}
+  .journey-open .tagline{margin-top:18px}
+  .journey-open .lead{margin-top:12px}
+}
