@@ -6,10 +6,12 @@ Idioma principal: espanhol, com português e inglês no seletor ES | PT | EN.
 ## Estrutura
 
 ```
-index.html      página principal (conteúdo e textos)
+index.html      página principal (conteúdo, textos e SEO/JSON-LD)
 style.css       estilos (visual grafite / areia / marfim / verde-oliva)
 script.js       idiomas ES/PT/EN, menu, galeria e formulário de orçamento
 assets/         fotografias reais + vídeo do tour da abertura (tour-casa.mp4) e poster
+robots.txt      instruções para motores de busca
+sitemap.xml     mapa do site para motores de busca
 README.md       este ficheiro
 ```
 
@@ -60,3 +62,12 @@ GitHub Pages não o altera.
   os saltos do vídeo em alguns navegadores.
 - O formulário de orçamento prepara a mensagem para WhatsApp/email; não há
   servidor nem base de dados por trás do site.
+
+## SEO e domínio
+
+- Canonical, Open Graph e JSON-LD apontam para o endereço atual
+  `https://xx7rg.github.io/san-nicolas-reformas/`, porque o domínio próprio
+  ainda não responde.
+- Quando `www.san-nicolasreformas.com` estiver ligado e com HTTPS ativo,
+  trocar esse endereço pelo domínio próprio em: `index.html` (canonical,
+  og:url, og:image, twitter:image e JSON-LD), `robots.txt` e `sitemap.xml`.

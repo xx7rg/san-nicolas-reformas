@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://xx7rg.github.io/san-nicolas-reformas/sitemap.xml
