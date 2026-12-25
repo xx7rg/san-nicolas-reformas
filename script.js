@@ -13,9 +13,6 @@ es:{
  heroLead:"Reformas integrales, cocinas y baños, albañilería y acabados, y rehabilitación de inmuebles para clientes particulares en Vigo y en toda Galicia.",
  heroAlt:"Salón amplio y luminoso con sofá beige",
  heroCaption:"El Casco Vello de Vigo. Nuestra base está en la calle Marqués de Valladares, en pleno centro.",
- heroPhoneLabel:"Teléfono y WhatsApp",
- fact1:"Base en Vigo",fact1Val:"C/ Marqués de Valladares Nº 13, 1º",
- fact2:"Trabajamos en toda Galicia",
  fact3:"Contacto directo",fact3Val:"Teléfono, WhatsApp y correo, sin intermediarios",
  secServicesIndex:"Servicios",secServicesTitle:"Qué hacemos",
  secServicesIntro:"Desde la reforma completa de un piso hasta un trabajo concreto en una sola estancia. Si tu proyecto mezcla varias cosas, cuéntanoslo todo en la misma solicitud.",
@@ -95,13 +92,9 @@ es:{
  privacyBody2:"No utilizamos cookies de rastreo ni herramientas de análisis que identifiquen a los visitantes.",
  privacyBody3:"La tipografía se carga desde Google Fonts, que puede recibir tu dirección IP al servir los archivos de fuente.",
  privacyBody4:"Si nos escribes por WhatsApp, teléfono o correo, usaremos tus datos solo para responder a tu solicitud y preparar tu presupuesto.",
- ctaShort:"Presupuesto",ctaHero:"Solicita tu presupuesto",heroTagline:"Transformamos tu vivienda, mejoramos tu día a día",strip1:"Reformas integrales",strip2:"Cocinas y baños",strip3:"Albañilería y acabados",strip4:"Rehabilitación de inmuebles",strip5:"Trabajos específicos",whyTitle:"¿Por qué elegirnos?",whyCta:"Habla con nosotros",talkTitle:"¿Hablamos?",
+ ctaShort:"Presupuesto",heroTagline:"Transformamos tu vivienda, mejoramos tu día a día",strip1:"Reformas integrales",strip2:"Cocinas y baños",strip3:"Albañilería y acabados",strip4:"Rehabilitación de inmuebles",strip5:"Trabajos específicos",whyTitle:"¿Por qué elegirnos?",whyCta:"Habla con nosotros",talkTitle:"¿Hablamos?",
  journeyLabel:"Presentación de San Nicolás Reformas",journeyScroll:"Desliza para descubrir",railWord:"Reforma",
  sceneName1:"Inicio",sceneName6:"Tu casa renovada",
-
-
-
-
  finaleTitle:"Tu casa, renovada.",tourEntry:"La entrada",tourLiving:"El salón",tourKitchen:"La cocina",finaleText:"Cuéntanos qué quieres renovar y en qué localidad está la vivienda. Te preparamos un presupuesto claro antes de empezar.",
  quickActions:"Acciones rápidas",waHello:"Hola, quiero pedir presupuesto para una reforma.",mailBody:"Hola, quiero pedir presupuesto para una reforma.\n\nTipo de trabajo:\nLocalidad:\nProyecto:",
  aboutManifesto:"Una reforma bien hecha se nota en lo que no se ve.",
@@ -125,9 +118,6 @@ pt:{
  heroLead:"Reformas integrais, cozinhas e casas de banho, alvenaria e acabamentos, e reabilitação de imóveis para clientes particulares em Vigo e em toda a Galiza.",
  heroAlt:"Sala ampla e luminosa com sofá bege",
  heroCaption:"O Casco Vello de Vigo. A nossa base fica na rua Marqués de Valladares, em pleno centro.",
- heroPhoneLabel:"Telefone e WhatsApp",
- fact1:"Base em Vigo",fact1Val:"C/ Marqués de Valladares Nº 13, 1º",
- fact2:"Trabalhamos em toda a Galiza",
  fact3:"Contacto direto",fact3Val:"Telefone, WhatsApp e email, sem intermediários",
  secServicesIndex:"Serviços",secServicesTitle:"O que fazemos",
  secServicesIntro:"Desde a reforma completa de um apartamento até um trabalho concreto numa só divisão. Se o seu projeto mistura várias coisas, conte-nos tudo no mesmo pedido.",
@@ -207,13 +197,9 @@ pt:{
  privacyBody2:"Não utilizamos cookies de rastreio nem ferramentas de análise que identifiquem os visitantes.",
  privacyBody3:"A tipografia é carregada a partir do Google Fonts, que pode receber o seu endereço IP ao servir os ficheiros da fonte.",
  privacyBody4:"Se nos escrever por WhatsApp, telefone ou email, usaremos os seus dados apenas para responder ao seu pedido e preparar o seu orçamento.",
- ctaShort:"Orçamento",ctaHero:"Peça o seu orçamento",heroTagline:"Transformamos a sua casa, melhoramos o seu dia a dia",strip1:"Reformas integrais",strip2:"Cozinhas e casas de banho",strip3:"Alvenaria e acabamentos",strip4:"Reabilitação de imóveis",strip5:"Trabalhos específicos",whyTitle:"Porquê escolher-nos?",whyCta:"Fale connosco",talkTitle:"Falamos?",
+ ctaShort:"Orçamento",heroTagline:"Transformamos a sua casa, melhoramos o seu dia a dia",strip1:"Reformas integrais",strip2:"Cozinhas e casas de banho",strip3:"Alvenaria e acabamentos",strip4:"Reabilitação de imóveis",strip5:"Trabalhos específicos",whyTitle:"Porquê escolher-nos?",whyCta:"Fale connosco",talkTitle:"Falamos?",
  journeyLabel:"Apresentação da San Nicolás Reformas",journeyScroll:"Deslize para descobrir",railWord:"Reforma",
  sceneName1:"Início",sceneName6:"A sua casa renovada",
-
-
-
-
  finaleTitle:"A sua casa, renovada.",tourEntry:"A entrada",tourLiving:"A sala de estar",tourKitchen:"A cozinha",finaleText:"Diga-nos o que quer renovar e em que localidade fica a habitação. Preparamos-lhe um orçamento claro antes de começar.",
  quickActions:"Ações rápidas",waHello:"Olá, quero pedir um orçamento para uma reforma.",mailBody:"Olá, quero pedir um orçamento para uma reforma.\n\nTipo de trabalho:\nLocalidade:\nProjeto:",
  aboutManifesto:"Uma reforma bem feita nota-se no que não se vê.",
@@ -237,9 +223,6 @@ en:{
  heroLead:"Full renovations, kitchens and bathrooms, masonry and finishes, and property rehabilitation for private clients in Vigo and across Galicia.",
  heroAlt:"Bright, spacious living room with a beige sofa",
  heroCaption:"Vigo's old town. Our base is on Calle Marqués de Valladares, right in the centre.",
- heroPhoneLabel:"Phone and WhatsApp",
- fact1:"Based in Vigo",fact1Val:"C/ Marqués de Valladares Nº 13, 1º",
- fact2:"Working across Galicia",
  fact3:"Direct contact",fact3Val:"Phone, WhatsApp and email, no middlemen",
  secServicesIndex:"Services",secServicesTitle:"What we do",
  secServicesIntro:"From a complete flat renovation to a single job in one room. If your project mixes several things, tell us everything in one request.",
@@ -319,13 +302,9 @@ en:{
  privacyBody2:"We do not use tracking cookies or analytics tools that identify visitors.",
  privacyBody3:"The typeface is loaded from Google Fonts, which may receive your IP address when serving the font files.",
  privacyBody4:"If you write to us by WhatsApp, phone or email, we will use your details only to reply to your request and prepare your quote.",
- ctaShort:"Get a quote",ctaHero:"Request your quote",heroTagline:"We transform your home and improve your everyday life",strip1:"Full renovations",strip2:"Kitchens and bathrooms",strip3:"Masonry and finishes",strip4:"Property rehabilitation",strip5:"Specific jobs",whyTitle:"Why choose us?",whyCta:"Talk to us",talkTitle:"Shall we talk?",
+ ctaShort:"Get a quote",heroTagline:"We transform your home and improve your everyday life",strip1:"Full renovations",strip2:"Kitchens and bathrooms",strip3:"Masonry and finishes",strip4:"Property rehabilitation",strip5:"Specific jobs",whyTitle:"Why choose us?",whyCta:"Talk to us",talkTitle:"Shall we talk?",
  journeyLabel:"San Nicolás Reformas introduction",journeyScroll:"Scroll to discover",railWord:"Renovation",
  sceneName1:"Home",sceneName6:"Your home, renewed",
-
-
-
-
  finaleTitle:"Your home, renewed.",tourEntry:"The entrance",tourLiving:"The living room",tourKitchen:"The kitchen",finaleText:"Tell us what you want to renovate and which town the property is in. We will prepare a clear quote before starting.",
  quickActions:"Quick actions",waHello:"Hello, I would like a quote for a renovation.",mailBody:"Hello, I would like a quote for a renovation.\n\nType of work:\nTown:\nProject:",
  aboutManifesto:"A well-made renovation shows in what you cannot see.",

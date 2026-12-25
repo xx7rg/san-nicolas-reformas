@@ -66,10 +66,6 @@ html,body{overflow-x:clip}
 .journey-open .tagline{margin-top:28px;font-size:clamp(1.35rem,2.6vw,2rem);font-weight:800;line-height:1.25;max-width:22ch;text-wrap:balance;text-shadow:0 1px 14px rgba(0,0,0,.4)}
 .journey-open .lead{margin-top:15px;font-size:1.06rem;color:#e8e2d0;max-width:52ch;text-shadow:0 1px 12px rgba(0,0,0,.45)}
 .hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px}
-.hero-meta{display:flex;flex-wrap:wrap;gap:10px 44px;margin-top:46px;padding-top:22px;border-top:1px solid rgba(244,239,226,.28);font-size:.95rem;color:#ddd6c2;max-width:760px}
-.hero-meta strong{color:#fff}
-.hero-meta a{color:#fff;font-weight:800;text-decoration:none;padding:12px 2px;margin:-12px 0;display:inline-block}
-.hero-meta a:hover{color:var(--sand-soft)}
 
 /* Etiquetas del recorrido */
 .tour-label{position:absolute;z-index:10;left:max(28px,calc((100vw - 1280px)/2 + 28px));bottom:64px;display:flex;align-items:center;gap:12px;padding:10px 18px 10px 12px;background:rgba(20,24,22,.58);border:1px solid rgba(201,168,106,.45);border-radius:999px;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);font-size:.82rem;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:#fff;opacity:0;visibility:hidden;pointer-events:none;will-change:transform,opacity}
@@ -103,12 +99,9 @@ html,body{overflow-x:clip}
   .journey-shade{background:linear-gradient(180deg,rgba(18,22,19,.6) 0%,rgba(18,22,19,.28) 38%,rgba(18,22,19,.58) 72%,rgba(18,22,19,.88) 100%)}
   .journey-open{padding-top:20px;padding-bottom:178px;justify-content:flex-end}
   .journey-open .kicker,.journey-finale .kicker{font-size:.7rem;letter-spacing:.16em}
-  .journey-open .hero-cta{margin-top:24px;gap:10px}
-  .journey-open .hero-cta .btn{min-height:50px;padding:11px 18px}
   .journey-open h1{font-size:3.05rem}
   .journey-open .lead{font-size:1rem}
-  .hero-meta{display:none}
-  .tour-label{left:20px;bottom:118px}
+    .tour-label{left:20px;bottom:118px}
   .journey-finale{padding-top:20px;padding-bottom:178px;justify-content:flex-end}
   .journey-rail{right:14px;top:58%;height:min(30svh,280px)}
   .rail-label{display:none}
@@ -513,7 +506,6 @@ dialog.legal-modal[open]{animation:lb-in .4s var(--ease)}
 .journey-open h1 .gold{letter-spacing:.012em}
 .journey-open .tagline{margin-top:22px;letter-spacing:-.01em}
 .journey-open .lead{border-left:2px solid rgba(201,168,106,.75);padding-left:18px}
-.hero-meta{letter-spacing:.02em}
 .sec-head{border-bottom:1px solid var(--line);padding-bottom:34px}
 .sec-head h2,.why-copy h2,.contact h2{letter-spacing:-.018em}
 .kicker{letter-spacing:.26em}
@@ -537,7 +529,6 @@ dialog.legal-modal[open]{animation:lb-in .4s var(--ease)}
 .journey-open h1{margin-top:18px}
 .journey-open .tagline{margin-top:18px}
 .hero-cta{margin-top:28px}
-.hero-meta{margin-top:34px;padding-top:18px}
 
 /* ============================================================
    Ronda editorial: identidade, galeria mosaico, sobre com
@@ -645,14 +636,12 @@ section{padding:118px 0}
 .journey-open .lead{border-left:0;padding-left:0}
 .journey-open .kicker{letter-spacing:.2em}
 @media (min-width:901px){
-  .journey-open{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(300px,.75fr);grid-template-areas:"kicker kicker" "title tag" "title lead" "title cta" "meta meta";align-content:end;column-gap:72px;padding-bottom:104px}
+  .journey-open{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(300px,.75fr);grid-template-areas:"kicker kicker" "title tag" "title lead";align-content:end;column-gap:72px;padding-bottom:104px}
   .journey-open .kicker{grid-area:kicker;margin-bottom:26px}
   .journey-open h1{grid-area:title;align-self:end;margin:0;font-size:clamp(4.2rem,8.6vw,8rem);line-height:.92;letter-spacing:-.025em}
   .journey-open .tagline{grid-area:tag;align-self:end;margin:0;font-size:clamp(1.5rem,2.2vw,2rem);max-width:17ch}
   .journey-open .lead{grid-area:lead;margin-top:16px;max-width:44ch}
-  .journey-open .hero-cta{grid-area:cta;margin-top:26px}
-  .hero-meta{grid-area:meta;max-width:none;margin-top:52px}
-  .journey-finale h2{font-size:clamp(3.4rem,6.8vw,6.2rem);letter-spacing:-.025em}
+    .journey-finale h2{font-size:clamp(3.4rem,6.8vw,6.2rem);letter-spacing:-.025em}
 }
 @media (max-width:900px){
   .journey-open h1{letter-spacing:-.02em}
@@ -766,19 +755,13 @@ dialog.legal-modal{border-radius:2px;border-top:0}
   .journey-open h1{font-size:clamp(3.4rem,min(8.6vw,15.5vh),8rem)}
   .journey-open .tagline{font-size:clamp(1.35rem,min(2.2vw,3.6vh),2rem)}
   .journey-open .lead{font-size:clamp(.95rem,1.15vw,1.06rem);margin-top:clamp(10px,2vh,16px)}
-  .journey-open .hero-cta{margin-top:clamp(18px,3.4vh,28px)}
-  .hero-meta{flex-wrap:nowrap;justify-content:space-between;gap:12px 28px;
-    margin-top:clamp(28px,5.5vh,52px);padding-top:clamp(14px,2.4vh,20px);
-    font-size:clamp(.86rem,1.05vw,.95rem)}
-  .hero-meta>span{white-space:nowrap}
-}
+    }
 @media (min-width:901px) and (max-height:720px){
   .journey-open .btn{min-height:48px;padding:10px 22px}
   .journey-hint{bottom:18px}
 }
 @media (min-width:901px) and (max-height:620px){
-  .hero-meta{display:none}
-  .journey-open{padding-bottom:64px}
+    .journey-open{padding-bottom:64px}
 }
 /* Ecrãs muito largos (zoom 80%): hero não estica sem limite */
 @media (min-width:1920px){
@@ -794,3 +777,25 @@ dialog.legal-modal{border-radius:2px;border-top:0}
   .journey-hint{bottom:auto;top:16px}
 }
 .journey-open h1 .line{display:block}
+
+/* ============================================================
+   HERO LIMPO — sem botões nem linha de contactos na abertura
+   (ficam no cabeçalho, contacto e rodapé). Coluna direita só
+   com tagline + lead, alinhada com o título e com respiro
+   garantido sob o cabeçalho em qualquer zoom/altura.
+   ============================================================ */
+@media (min-width:901px){
+  .journey-open{align-content:center;
+    padding-top:clamp(28px,5vh,56px);
+    padding-bottom:clamp(84px,12vh,120px)}
+  .journey-open h1{font-size:clamp(3.4rem,min(8.6vw,14.5vh),8rem);align-self:start}
+  .journey-open .tagline{align-self:start;margin-top:6px;
+    font-size:clamp(1.45rem,min(2.3vw,3.8vh),2.1rem);line-height:1.22}
+  .journey-open .lead{align-self:start;margin-top:clamp(14px,2.6vh,22px);max-width:42ch}
+}
+@media (min-width:1920px){
+  .journey-open h1{font-size:clamp(3.4rem,min(7.2vw,14.5vh),8.2rem)}
+}
+@media (max-width:900px){
+  .journey-open{justify-content:flex-end;padding-top:76px;padding-bottom:104px}
+}
