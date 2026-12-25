@@ -88,12 +88,12 @@ es:{
  footProto:"Versión para aprobación, pendiente de publicación en www.san-nicolasreformas.com",
  ctaShort:"Presupuesto",ctaHero:"Solicita tu presupuesto",heroTagline:"Transformamos tu vivienda, mejoramos tu día a día",strip1:"Reformas integrales",strip2:"Cocinas y baños",strip3:"Albañilería y acabados",strip4:"Rehabilitación de inmuebles",strip5:"Trabajos específicos",whyTitle:"¿Por qué elegirnos?",whyCta:"Habla con nosotros",talkTitle:"¿Hablamos?",
  journeyLabel:"Presentación de San Nicolás Reformas",journeyScroll:"Desliza para descubrir",railWord:"Reforma",
- sceneName1:"Inicio",sceneName2:"Cocinas",sceneName3:"Baños",sceneName4:"En obra",sceneName5:"Reformas integrales",sceneName6:"Tu casa renovada",
- chip2Kicker:"Cocinas",chip2Title:"Cocinas que se viven cada día",chip2Text:"Cocinas nuevas o renovadas por completo, con buena distribución y acabados fáciles de mantener.",
- chip3Kicker:"Baños",chip3Title:"Baños renovados a tu medida",chip3Text:"Ducha, bañera, sanitarios y revestimientos nuevos, pensados para el uso diario.",
- chip4Kicker:"Trabajo en curso",chip4Title:"Albañilería y acabados",chip4Text:"Paredes derechas, suelos nivelados y remates limpios: la base de una reforma bien hecha.",
- chip5Kicker:"Reformas integrales",chip5Title:"Espacios que se abren y respiran",chip5Text:"Renovación completa de la vivienda, coordinando todos los trabajos en un mismo proyecto.",
- finaleTitle:"Tu casa, renovada.",finaleText:"Cuéntanos qué quieres renovar y en qué localidad está la vivienda. Te preparamos un presupuesto claro antes de empezar.",
+ sceneName1:"Inicio",sceneName6:"Tu casa renovada",
+
+
+
+
+ finaleTitle:"Tu casa, renovada.",tourEntry:"La entrada",tourLiving:"El salón",tourKitchen:"La cocina",illustrativeVideo:"Vídeo ilustrativo",finaleText:"Cuéntanos qué quieres renovar y en qué localidad está la vivienda. Te preparamos un presupuesto claro antes de empezar.",
  quickActions:"Acciones rápidas",waHello:"Hola, quiero pedir presupuesto para una reforma.",mailBody:"Hola, quiero pedir presupuesto para una reforma.\n\nTipo de trabajo:\nLocalidad:\nProyecto:"
 },
 pt:{
@@ -183,12 +183,12 @@ pt:{
  footProto:"Versão para aprovação, pendente de publicação em www.san-nicolasreformas.com",
  ctaShort:"Orçamento",ctaHero:"Peça o seu orçamento",heroTagline:"Transformamos a sua casa, melhoramos o seu dia a dia",strip1:"Reformas integrais",strip2:"Cozinhas e casas de banho",strip3:"Alvenaria e acabamentos",strip4:"Reabilitação de imóveis",strip5:"Trabalhos específicos",whyTitle:"Porquê escolher-nos?",whyCta:"Fale connosco",talkTitle:"Falamos?",
  journeyLabel:"Apresentação da San Nicolás Reformas",journeyScroll:"Deslize para descobrir",railWord:"Reforma",
- sceneName1:"Início",sceneName2:"Cozinhas",sceneName3:"Casas de banho",sceneName4:"Em obra",sceneName5:"Reformas integrais",sceneName6:"A sua casa renovada",
- chip2Kicker:"Cozinhas",chip2Title:"Cozinhas para viver todos os dias",chip2Text:"Cozinhas novas ou renovadas por completo, com boa distribuição e acabamentos fáceis de manter.",
- chip3Kicker:"Casas de banho",chip3Title:"Casas de banho renovadas à sua medida",chip3Text:"Duche, banheira, loiças e revestimentos novos, pensados para o uso diário.",
- chip4Kicker:"Trabalho em curso",chip4Title:"Alvenaria e acabamentos",chip4Text:"Paredes direitas, pavimentos nivelados e remates limpos: a base de uma reforma bem feita.",
- chip5Kicker:"Reformas integrais",chip5Title:"Espaços que se abrem e respiram",chip5Text:"Renovação completa da habitação, coordenando todos os trabalhos num mesmo projeto.",
- finaleTitle:"A sua casa, renovada.",finaleText:"Diga-nos o que quer renovar e em que localidade fica a habitação. Preparamos-lhe um orçamento claro antes de começar.",
+ sceneName1:"Início",sceneName6:"A sua casa renovada",
+
+
+
+
+ finaleTitle:"A sua casa, renovada.",tourEntry:"A entrada",tourLiving:"A sala de estar",tourKitchen:"A cozinha",illustrativeVideo:"Vídeo ilustrativo",finaleText:"Diga-nos o que quer renovar e em que localidade fica a habitação. Preparamos-lhe um orçamento claro antes de começar.",
  quickActions:"Ações rápidas",waHello:"Olá, quero pedir um orçamento para uma reforma.",mailBody:"Olá, quero pedir um orçamento para uma reforma.\n\nTipo de trabalho:\nLocalidade:\nProjeto:"
 },
 en:{
@@ -278,12 +278,12 @@ en:{
  footProto:"Version for approval, pending publication at www.san-nicolasreformas.com",
  ctaShort:"Get a quote",ctaHero:"Request your quote",heroTagline:"We transform your home and improve your everyday life",strip1:"Full renovations",strip2:"Kitchens and bathrooms",strip3:"Masonry and finishes",strip4:"Property rehabilitation",strip5:"Specific jobs",whyTitle:"Why choose us?",whyCta:"Talk to us",talkTitle:"Shall we talk?",
  journeyLabel:"San Nicolás Reformas introduction",journeyScroll:"Scroll to discover",railWord:"Renovation",
- sceneName1:"Home",sceneName2:"Kitchens",sceneName3:"Bathrooms",sceneName4:"Work in progress",sceneName5:"Full renovations",sceneName6:"Your home, renewed",
- chip2Kicker:"Kitchens",chip2Title:"Kitchens made for every day",chip2Text:"New or fully renovated kitchens, with a good layout and finishes that are easy to maintain.",
- chip3Kicker:"Bathrooms",chip3Title:"Bathrooms renovated your way",chip3Text:"New shower, bath, fittings and coverings, designed for daily use.",
- chip4Kicker:"Work in progress",chip4Title:"Masonry and finishes",chip4Text:"Straight walls, level floors and clean joints: the foundation of a renovation done well.",
- chip5Kicker:"Full renovations",chip5Title:"Spaces that open up and breathe",chip5Text:"Complete home renovation, coordinating every trade in a single project.",
- finaleTitle:"Your home, renewed.",finaleText:"Tell us what you want to renovate and which town the property is in. We will prepare a clear quote before starting.",
+ sceneName1:"Home",sceneName6:"Your home, renewed",
+
+
+
+
+ finaleTitle:"Your home, renewed.",tourEntry:"The entrance",tourLiving:"The living room",tourKitchen:"The kitchen",illustrativeVideo:"Illustrative video",finaleText:"Tell us what you want to renovate and which town the property is in. We will prepare a clear quote before starting.",
  quickActions:"Quick actions",waHello:"Hello, I would like a quote for a renovation.",mailBody:"Hello, I would like a quote for a renovation.\n\nType of work:\nTown:\nProject:"
 }
 };
@@ -409,12 +409,11 @@ form.addEventListener("submit", function(ev){
   }
 });
 
-/* Viaje cinematográfico controlado por el scroll (6 escenas, fotos reales) */
+/* Apertura en vídeo: tour controlado SOLO por el scroll (sin autoplay) */
 (function(){
   var journey = document.getElementById("inicio");
-  if(!journey) return;
-  var layers = Array.prototype.slice.call(journey.querySelectorAll(".journey-layer"));
-  var chips = Array.prototype.slice.call(journey.querySelectorAll(".journey-chip"));
+  var video = document.getElementById("tour-video");
+  if(!journey || !video) return;
   var open = document.getElementById("journey-open");
   var finale = document.getElementById("journey-finale");
   var finaleFx = finale ? Array.prototype.slice.call(finale.querySelectorAll(".fx")) : [];
@@ -422,62 +421,74 @@ form.addEventListener("submit", function(ev){
   var railDot = document.getElementById("rail-dot");
   var railFill = document.getElementById("rail-fill");
   var railLabel = document.getElementById("rail-label");
-  var counterNum = document.getElementById("counter-num");
-  var counterName = document.getElementById("counter-name");
-  var counterFill = document.getElementById("counter-fill");
-  var sceneKeys = ["sceneName1","sceneName2","sceneName3","sceneName4","sceneName5","sceneName6"];
+  var progressFill = document.getElementById("tour-progress-fill");
+  var labels = Array.prototype.slice.call(journey.querySelectorAll(".tour-label"));
+  /* Ventanas de progreso [inicio, fin] de cada etiqueta */
+  var labelWindows = [[0.16,0.38],[0.44,0.66],[0.70,0.86]];
+  var labelKeys = ["tourEntry","tourLiving","tourKitchen"];
   var reduced = window.matchMedia("(prefers-reduced-motion: reduce)");
-  if(reduced.matches || layers.length < 2) return; /* CSS muestra la apertura estática */
+  if(reduced.matches) return; /* CSS: poster + título + CTAs, sin prender el scroll */
 
   function clamp(v,a,b){ return v < a ? a : (v > b ? b : v); }
   function smooth(a,b,x){
     var k = clamp((x - a) / (b - a), 0, 1);
     return k * k * (3 - 2 * k);
   }
-  var target = 0, cur = -1, rafId = null, lastScene = -1;
+  var duration = 0, target = 0, cur = -1, shownTime = -1;
+  var rafId = null, lastSeekAt = 0, lastPhase = "", lastFrameAt = 0;
+
+  function readDuration(){
+    if(isFinite(video.duration) && video.duration > 0) duration = video.duration;
+  }
+  readDuration(); /* los metadatos pueden haber llegado antes de este script */
+  video.addEventListener("loadedmetadata", function(){ readDuration(); wake(); });
+  video.addEventListener("canplay", wake);
+  video.addEventListener("error", function(){ video.style.display = "none"; }, true);
+  /* Desbloqueo de búsqueda en iOS: un toque breve reproduce y pausa al instante */
+  var primed = false;
+  function prime(){
+    if(primed) return; primed = true;
+    var pr = video.play();
+    if(pr && pr.then) pr.then(function(){ video.pause(); wake(); }).catch(function(){});
+  }
+  window.addEventListener("touchstart", prime, {passive:true, once:true});
+  window.addEventListener("pointerdown", prime, {passive:true, once:true});
 
   function measure(){
     var total = journey.offsetHeight - window.innerHeight;
     var rect = journey.getBoundingClientRect();
     target = total > 0 ? clamp(-rect.top / total, 0, 1) : 0;
   }
+  function seek(p){
+    if(!duration || video.readyState < 2) return;
+    var t = p * Math.max(duration - 0.05, 0);
+    var now = performance.now();
+    if(Math.abs(t - shownTime) < 0.04) return;
+    if(video.seeking && now - lastSeekAt < 90) return; /* no saturar el decodificador */
+    lastSeekAt = now; shownTime = t;
+    try{ video.currentTime = t; }catch(e){}
+  }
   function render(p){
-    var tt = p * 5; /* línea de tiempo: centros de escena en 0..5 */
-    layers.forEach(function(layer, i){
-      var d = tt - i, ad = Math.abs(d);
-      var opacity = 1 - smooth(0.42, 0.95, ad);
-      if(i === 0) opacity = 1 - smooth(0.5, 0.98, tt);
-      if(i === 5) opacity = smooth(4.05, 4.62, tt);
-      var scale = 1.03 + 0.055 * Math.min(ad, 1) + 0.028 * clamp(d + 0.5, 0, 1);
-      var dir = (i % 2 === 0) ? 1 : -1;
-      var panX = clamp(dir * d * 1.15, -1.5, 1.5);
-      var panY = clamp(-d * 0.7, -1, 1);
-      layer.style.opacity = opacity.toFixed(3);
-      layer.style.visibility = opacity <= 0.01 ? "hidden" : "visible";
-      layer.style.zIndex = String(i + 1);
-      layer.style.transform = "translate3d(" + panX.toFixed(3) + "%," + panY.toFixed(3) + "%,0) scale(" + scale.toFixed(4) + ")";
-    });
-    /* Apertura: sale con desenfoque y subida */
-    var ok = smooth(0.18, 0.72, tt);
+    seek(p);
+    /* Apertura: sale con desenfoque y subida al empezar a entrar */
+    var ok = smooth(0.02, 0.15, p);
     open.style.opacity = (1 - ok).toFixed(3);
     open.style.transform = "translateY(" + (-46 * ok).toFixed(1) + "px)";
     open.style.filter = ok > 0.01 ? "blur(" + (8 * ok).toFixed(2) + "px)" : "";
     open.style.pointerEvents = ok > 0.5 ? "none" : "";
     open.style.visibility = ok >= 0.99 ? "hidden" : "visible";
-    /* Chips de escena */
-    chips.forEach(function(chip){
-      var i = parseInt(chip.getAttribute("data-chip"), 10);
-      var d = Math.abs(tt - i);
-      var k = 1 - smooth(0.34, 0.62, d);
-      chip.style.opacity = k.toFixed(3);
-      chip.style.visibility = k <= 0.01 ? "hidden" : "visible";
-      chip.style.transform = "translateY(" + (26 * (1 - k)).toFixed(1) + "px)";
-      chip.style.filter = k < 0.99 ? "blur(" + (6 * (1 - k)).toFixed(2) + "px)" : "";
+    /* Etiquetas del recorrido */
+    labels.forEach(function(el, i){
+      var w = labelWindows[i];
+      var k = smooth(w[0], w[0] + 0.05, p) * (1 - smooth(w[1] - 0.05, w[1], p));
+      el.style.opacity = k.toFixed(3);
+      el.style.visibility = k <= 0.01 ? "hidden" : "visible";
+      el.style.transform = "translateY(" + (14 * (1 - k)).toFixed(1) + "px)";
     });
     /* Finale: entra resolviendo el desenfoque, con escalonado */
-    var fk = smooth(4.38, 4.9, tt);
+    var fk = smooth(0.87, 0.98, p);
     finaleFx.forEach(function(el, idx){
-      var k = smooth(4.38 + idx * 0.06, 4.78 + idx * 0.06, tt);
+      var k = smooth(0.87 + idx * 0.015, 0.955 + idx * 0.015, p);
       el.style.opacity = k.toFixed(3);
       el.style.transform = "translateY(" + (28 * (1 - k)).toFixed(1) + "px)";
       el.style.filter = k < 0.99 ? "blur(" + (10 * (1 - k)).toFixed(2) + "px)" : "";
@@ -486,34 +497,40 @@ form.addEventListener("submit", function(ev){
     finale.style.visibility = fk <= 0.01 ? "hidden" : "visible";
     /* Indicador de scroll */
     if(hint){
-      var hk = 1 - smooth(0.04, 0.34, tt);
+      var hk = 1 - smooth(0.01, 0.08, p);
       hint.style.opacity = hk.toFixed(3);
       hint.style.visibility = hk <= 0.01 ? "hidden" : "visible";
     }
-    /* Rail + contador */
+    /* Rail + barra de progreso */
     var pct = (p * 100).toFixed(2) + "%";
     if(railDot) railDot.style.top = pct;
     if(railFill) railFill.style.height = pct;
-    if(counterFill) counterFill.style.width = pct;
-    var scene = clamp(Math.round(tt), 0, 5);
-    if(scene !== lastScene){
-      lastScene = scene;
-      if(counterNum) counterNum.textContent = "0" + (scene + 1);
-      [counterName, railLabel].forEach(function(el){
-        if(!el) return;
-        el.setAttribute("data-i18n", sceneKeys[scene]);
-        el.textContent = t(sceneKeys[scene]);
-      });
+    if(progressFill) progressFill.style.width = pct;
+    var phase = p < 0.14 ? "sceneName1"
+      : p < 0.41 ? labelKeys[0]
+      : p < 0.68 ? labelKeys[1]
+      : p < 0.87 ? labelKeys[2] : "sceneName6";
+    if(phase !== lastPhase){
+      lastPhase = phase;
+      if(railLabel){
+        railLabel.setAttribute("data-i18n", phase);
+        railLabel.textContent = t(phase);
+      }
     }
   }
-  function loop(){
+  function loop(now){
     rafId = null;
     measure();
     if(cur < 0) cur = target;
-    cur += (target - cur) * 0.085;
-    if(Math.abs(target - cur) < 0.0005) cur = target;
+    var dt = lastFrameAt ? Math.min((now - lastFrameAt) / 1000, 0.1) : 0.016;
+    lastFrameAt = now;
+    cur += (target - cur) * (1 - Math.exp(-dt * 7));
+    if(Math.abs(target - cur) < 0.0004) cur = target;
     render(cur);
-    if(cur !== target) rafId = window.requestAnimationFrame(loop);
+    if(cur !== target || (duration && Math.abs(cur * duration - shownTime) > 0.05)){
+      /* sigue hasta converger */
+      rafId = window.requestAnimationFrame(loop);
+    }
   }
   function wake(){ if(rafId === null) rafId = window.requestAnimationFrame(loop); }
   window.addEventListener("scroll", wake, {passive:true});

@@ -11,13 +11,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="assets/hero-salon.jpg" fetchpriority="high">
-<link rel="preload" as="image" href="assets/cocina-isla.jpg">
-<link rel="preload" as="image" href="assets/bano-lujo.jpg">
-<link rel="preload" as="image" href="assets/enlucido-pared.jpg">
-<link rel="preload" as="image" href="assets/cocina-comedor.jpg">
-<link rel="preload" as="image" href="assets/salon-lujo.jpg">
-<noscript><style>.journey{height:auto!important}.journey-stage{position:relative!important}.journey-rail,.journey-counter,.journey-hint,.journey-chip,.journey-finale{display:none!important}</style></noscript>
+<noscript><style>.journey{height:auto!important}.journey-stage{position:relative!important;height:auto!important;min-height:min(88svh,860px)}.tour-video{display:none!important}.journey-rail,.journey-hint,.tour-label,.journey-finale,.tour-progress{display:none!important}.journey-open{height:auto!important;min-height:min(88svh,860px)}</style></noscript>
+<link rel="preload" as="image" href="assets/tour-casa-poster.jpg" fetchpriority="high">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -51,17 +46,11 @@
 </header>
 
 <main id="contenido">
-  <!-- VIAJE CINEMATOGRÁFICO (scroll-driven) -->
+  <!-- APERTURA EN VÍDEO (tour controlado solo por el scroll) -->
   <section class="journey" id="inicio" data-i18n-attr="aria-label:journeyLabel" aria-label="Presentación de San Nicolás Reformas">
     <div class="journey-stage" id="journey-stage">
-      <div class="journey-layers" aria-hidden="false">
-        <figure class="journey-layer" data-scene="0"><img src="assets/hero-salon.jpg" fetchpriority="high" decoding="async" data-i18n-attr="alt:heroAlt" alt="Salón amplio y luminoso con sofá beige"></figure>
-        <figure class="journey-layer" data-scene="1"><img src="assets/cocina-isla.jpg" loading="eager" decoding="async" data-i18n-attr="alt:altKitchen" alt="Cocina moderna con isla central"></figure>
-        <figure class="journey-layer" data-scene="2"><img src="assets/bano-lujo.jpg" loading="eager" decoding="async" data-i18n-attr="alt:altGalBath" alt="Baño con bañera exenta y doble lavabo"></figure>
-        <figure class="journey-layer" data-scene="3"><img src="assets/enlucido-pared.jpg" loading="eager" decoding="async" data-i18n-attr="alt:altMasonry" alt="Trabajador alisando una pared interior durante una reforma"></figure>
-        <figure class="journey-layer" data-scene="4"><img src="assets/cocina-comedor.jpg" loading="eager" decoding="async" data-i18n-attr="alt:altRehab" alt="Cocina abierta al comedor"></figure>
-        <figure class="journey-layer" data-scene="5"><img src="assets/salon-lujo.jpg" loading="eager" decoding="async" data-i18n-attr="alt:altIntegral" alt="Salón elegante con suelo de madera"></figure>
-      </div>
+      <img class="tour-poster" src="assets/tour-casa-poster.jpg" alt="" aria-hidden="true" fetchpriority="high" decoding="async">
+      <video class="tour-video" id="tour-video" src="assets/tour-casa.mp4" poster="assets/tour-casa-poster.jpg" muted playsinline preload="auto" disablepictureinpicture aria-hidden="true" tabindex="-1"></video>
       <div class="journey-shade" aria-hidden="true"></div>
 
       <!-- Apertura -->
@@ -84,27 +73,10 @@
         </div>
       </div>
 
-      <!-- Chips de escena -->
-      <div class="journey-chip" data-chip="1">
-        <p class="chip-kicker"><span>02</span><span data-i18n="chip2Kicker">Cocinas</span></p>
-        <h2 data-i18n="chip2Title">Cocinas que se viven cada día</h2>
-        <p data-i18n="chip2Text">Cocinas nuevas o renovadas por completo, con buena distribución y acabados fáciles de mantener.</p>
-      </div>
-      <div class="journey-chip" data-chip="2">
-        <p class="chip-kicker"><span>03</span><span data-i18n="chip3Kicker">Baños</span></p>
-        <h2 data-i18n="chip3Title">Baños renovados a tu medida</h2>
-        <p data-i18n="chip3Text">Ducha, bañera, sanitarios y revestimientos nuevos, pensados para el uso diario.</p>
-      </div>
-      <div class="journey-chip" data-chip="3">
-        <p class="chip-kicker"><span>04</span><span data-i18n="chip4Kicker">Trabajo en curso</span></p>
-        <h2 data-i18n="chip4Title">Albañilería y acabados</h2>
-        <p data-i18n="chip4Text">Paredes derechas, suelos nivelados y remates limpios: la base de una reforma bien hecha.</p>
-      </div>
-      <div class="journey-chip" data-chip="4">
-        <p class="chip-kicker"><span>05</span><span data-i18n="chip5Kicker">Reformas integrales</span></p>
-        <h2 data-i18n="chip5Title">Espacios que se abren y respiran</h2>
-        <p data-i18n="chip5Text">Renovación completa de la vivienda, coordinando todos los trabajos en un mismo proyecto.</p>
-      </div>
+      <!-- Etiquetas del recorrido -->
+      <p class="tour-label" data-tour-label="0"><span>01</span><span data-i18n="tourEntry">La entrada</span></p>
+      <p class="tour-label" data-tour-label="1"><span>02</span><span data-i18n="tourLiving">El salón</span></p>
+      <p class="tour-label" data-tour-label="2"><span>03</span><span data-i18n="tourKitchen">La cocina</span></p>
 
       <!-- Finale -->
       <div class="wrap journey-finale" id="journey-finale">
@@ -124,14 +96,8 @@
         <span class="rail-word" data-i18n="railWord">Reforma</span>
       </div>
 
-      <!-- Contador de escena -->
-      <div class="journey-counter" aria-hidden="true">
-        <span class="counter-num" id="counter-num">01</span>
-        <span class="counter-meta"><span class="counter-name" id="counter-name" data-i18n="sceneName1">Inicio</span><span class="counter-total">/ 06</span></span>
-        <span class="counter-bar"><span id="counter-fill"></span></span>
-      </div>
-
-      <p class="journey-illustrative" data-i18n="illustrativePlural">Fotografías ilustrativas</p>
+      <p class="journey-illustrative" data-i18n="illustrativeVideo">Vídeo ilustrativo</p>
+      <div class="tour-progress" aria-hidden="true"><span id="tour-progress-fill"></span></div>
 
       <div class="journey-hint" id="journey-hint" aria-hidden="true">
         <span data-i18n="journeyScroll">Desliza para descubrir</span>
