@@ -79,7 +79,7 @@ es:{
  msgService:"Tipo de trabajo",msgTown:"Localidad",msgPhone:"Teléfono",msgEmail:"Correo",msgProject:"Proyecto",
  footCredit:"Diseño y desarrollo:",
  required:"(obligatorio)",formGroupContact:"Tus datos",formGroupProject:"Tu proyecto",
- errName:"Escribe tu nombre.",errPhone:"Escribe tu teléfono o WhatsApp.",errEmail:"Revisa el correo: parece que falta algo.",
+ errName:"Escribe tu nombre.",errPhone:"Escribe un teléfono válido, con 9 dígitos o más.",errEmail:"Revisa el correo: parece que falta algo.",
  errService:"Selecciona el tipo de trabajo.",errMessage:"Cuéntanos brevemente qué quieres renovar.",
  formSending:"Preparando…",formDone:"¡Listo!",
  footRights:"Todos los derechos reservados.",legalLink:"Aviso legal",privacyLink:"Política de privacidad",footPlace:"Vigo, España",
@@ -91,7 +91,7 @@ es:{
  privacyBody1:"Este sitio no guarda los datos del formulario en ningún servidor: al enviar, se prepara un mensaje en tu propio WhatsApp o aplicación de correo, y eres tú quien decide enviarlo.",
  privacyBody2:"No utilizamos cookies de rastreo ni herramientas de análisis que identifiquen a los visitantes.",
  privacyBody3:"La tipografía se carga desde Google Fonts, que puede recibir tu dirección IP al servir los archivos de fuente.",
- privacyBody4:"Si nos escribes por WhatsApp, teléfono o correo, usaremos tus datos solo para responder a tu solicitud y preparar tu presupuesto.",
+ privacyBody4:"Si nos escribes por WhatsApp, teléfono o correo, usaremos tus datos solo para responder a tu solicitud y preparar tu presupuesto. WhatsApp y tu aplicación de correo son servicios de terceros, con sus propias políticas. Puedes pedirnos el acceso, la rectificación o la supresión de tus datos escribiendo a san.nicolas.sl@gmail.com.",
  ctaShort:"Presupuesto",heroTagline:"Transformamos tu vivienda, mejoramos tu día a día",strip1:"Reformas integrales",strip2:"Cocinas y baños",strip3:"Albañilería y acabados",strip4:"Rehabilitación de inmuebles",strip5:"Trabajos específicos",whyTitle:"¿Por qué elegirnos?",whyCta:"Habla con nosotros",talkTitle:"¿Hablamos?",
  journeyLabel:"Presentación de San Nicolás Reformas",journeyScroll:"Desliza para descubrir",railWord:"Reforma",
  sceneName1:"Inicio",sceneName6:"Tu casa renovada",
@@ -184,7 +184,7 @@ pt:{
  msgService:"Tipo de trabalho",msgTown:"Localidade",msgPhone:"Telefone",msgEmail:"Email",msgProject:"Projeto",
  footCredit:"Design e desenvolvimento:",
  required:"(obrigatório)",formGroupContact:"Os seus dados",formGroupProject:"O seu projeto",
- errName:"Escreva o seu nome.",errPhone:"Escreva o seu telefone ou WhatsApp.",errEmail:"Reveja o email: parece faltar alguma coisa.",
+ errName:"Escreva o seu nome.",errPhone:"Escreva um telefone válido, com 9 dígitos ou mais.",errEmail:"Reveja o email: parece faltar alguma coisa.",
  errService:"Selecione o tipo de trabalho.",errMessage:"Conte-nos brevemente o que quer renovar.",
  formSending:"A preparar…",formDone:"Pronto!",
  footRights:"Todos os direitos reservados.",legalLink:"Aviso legal",privacyLink:"Política de privacidade",footPlace:"Vigo, Espanha",
@@ -196,7 +196,7 @@ pt:{
  privacyBody1:"Este site não guarda os dados do formulário em nenhum servidor: ao enviar, é preparada uma mensagem no seu próprio WhatsApp ou aplicação de email, e é você quem decide enviá-la.",
  privacyBody2:"Não utilizamos cookies de rastreio nem ferramentas de análise que identifiquem os visitantes.",
  privacyBody3:"A tipografia é carregada a partir do Google Fonts, que pode receber o seu endereço IP ao servir os ficheiros da fonte.",
- privacyBody4:"Se nos escrever por WhatsApp, telefone ou email, usaremos os seus dados apenas para responder ao seu pedido e preparar o seu orçamento.",
+ privacyBody4:"Se nos escrever por WhatsApp, telefone ou email, usaremos os seus dados apenas para responder ao seu pedido e preparar o seu orçamento. O WhatsApp e a sua aplicação de email são serviços de terceiros, com as suas próprias políticas. Pode pedir-nos o acesso, a retificação ou o apagamento dos seus dados escrevendo para san.nicolas.sl@gmail.com.",
  ctaShort:"Orçamento",heroTagline:"Transformamos a sua casa, melhoramos o seu dia a dia",strip1:"Reformas integrais",strip2:"Cozinhas e casas de banho",strip3:"Alvenaria e acabamentos",strip4:"Reabilitação de imóveis",strip5:"Trabalhos específicos",whyTitle:"Porquê escolher-nos?",whyCta:"Fale connosco",talkTitle:"Falamos?",
  journeyLabel:"Apresentação da San Nicolás Reformas",journeyScroll:"Deslize para descobrir",railWord:"Reforma",
  sceneName1:"Início",sceneName6:"A sua casa renovada",
@@ -289,7 +289,7 @@ en:{
  msgService:"Type of work",msgTown:"Town",msgPhone:"Phone",msgEmail:"Email",msgProject:"Project",
  footCredit:"Design and development:",
  required:"(required)",formGroupContact:"Your details",formGroupProject:"Your project",
- errName:"Please enter your name.",errPhone:"Please enter your phone or WhatsApp.",errEmail:"Please check the email: something looks missing.",
+ errName:"Please enter your name.",errPhone:"Please enter a valid phone number, 9 digits or more.",errEmail:"Please check the email: something looks missing.",
  errService:"Please select the type of work.",errMessage:"Briefly tell us what you want to renovate.",
  formSending:"Preparing…",formDone:"Done!",
  footRights:"All rights reserved.",legalLink:"Legal notice",privacyLink:"Privacy policy",footPlace:"Vigo, Spain",
@@ -301,7 +301,7 @@ en:{
  privacyBody1:"This site does not store form data on any server: when you send, a message is prepared in your own WhatsApp or email app, and you decide whether to send it.",
  privacyBody2:"We do not use tracking cookies or analytics tools that identify visitors.",
  privacyBody3:"The typeface is loaded from Google Fonts, which may receive your IP address when serving the font files.",
- privacyBody4:"If you write to us by WhatsApp, phone or email, we will use your details only to reply to your request and prepare your quote.",
+ privacyBody4:"If you write to us by WhatsApp, phone or email, we will use your details only to reply to your request and prepare your quote. WhatsApp and your email app are third-party services with their own policies. You can ask us to access, correct or delete your details by writing to san.nicolas.sl@gmail.com.",
  ctaShort:"Get a quote",heroTagline:"We transform your home and improve your everyday life",strip1:"Full renovations",strip2:"Kitchens and bathrooms",strip3:"Masonry and finishes",strip4:"Property rehabilitation",strip5:"Specific jobs",whyTitle:"Why choose us?",whyCta:"Talk to us",talkTitle:"Shall we talk?",
  journeyLabel:"San Nicolás Reformas introduction",journeyScroll:"Scroll to discover",railWord:"Renovation",
  sceneName1:"Home",sceneName6:"Your home, renewed",
@@ -471,7 +471,7 @@ function setStatus(kind, text){
 }
 var fieldRules = [
   {id:"f-nombre", err:"err-nombre", test:function(v){ return v.length > 0; }},
-  {id:"f-telefono", err:"err-telefono", test:function(v){ return v.replace(/[^0-9]/g,"").length >= 6; }},
+  {id:"f-telefono", err:"err-telefono", test:function(v){ var d=v.replace(/[^0-9]/g,"").length; return d >= 9 && d <= 15; }},
   {id:"f-email", err:"err-email", test:function(v){ return v === "" || /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v); }},
   {id:"f-servicio", err:"err-servicio", test:function(v){ return v.length > 0; }},
   {id:"f-mensaje", err:"err-mensaje", test:function(v){ return v.length > 0; }}
@@ -515,9 +515,9 @@ form.addEventListener("submit", function(ev){
     t("msgHello").replace("{name}", name), "",
     t("msgService") + ": " + serviceLabel
   ];
-  if(town) lines.push(t("msgTown") + ": " + town);
+  lines.push(t("msgTown") + ": " + (town || "—"));
   lines.push(t("msgPhone") + ": " + phone);
-  if(email) lines.push(t("msgEmail") + ": " + email);
+  lines.push(t("msgEmail") + ": " + (email || "—"));
   lines.push("", t("msgProject") + ":", message);
   var body = lines.join("\n");
   /* Feedback: estado de envio -> feito, sem fingir envio por servidor.
