@@ -106,7 +106,15 @@ es:{
 
 
  finaleTitle:"Tu casa, renovada.",tourEntry:"La entrada",tourLiving:"El salón",tourKitchen:"La cocina",finaleText:"Cuéntanos qué quieres renovar y en qué localidad está la vivienda. Te preparamos un presupuesto claro antes de empezar.",
- quickActions:"Acciones rápidas",waHello:"Hola, quiero pedir presupuesto para una reforma.",mailBody:"Hola, quiero pedir presupuesto para una reforma.\n\nTipo de trabajo:\nLocalidad:\nProyecto:"
+ quickActions:"Acciones rápidas",waHello:"Hola, quiero pedir presupuesto para una reforma.",mailBody:"Hola, quiero pedir presupuesto para una reforma.\n\nTipo de trabajo:\nLocalidad:\nProyecto:",
+ aboutManifesto:"Una reforma bien hecha se nota en lo que no se ve.",
+ aboutP1:"En San Nicolás Reformas pensamos que el acabado empieza mucho antes de la última mano de pintura: está en la pared que queda derecha, en el suelo que no suena hueco, en el encuentro que no necesita silicona para disimularse. Por eso cuidamos la albañilería y los remates con la misma atención que la cocina o el baño que se ven en la foto final.",
+ aboutP2:"Trabajamos desde Vigo para clientes particulares de toda Galicia, sin intermediarios: cuando nos escribes por WhatsApp o nos llamas, hablas directamente con nosotros. Escuchamos qué quieres conseguir, valoramos el espacio, te preparamos un presupuesto claro antes de empezar y ordenamos la obra por fases, para que sepas en todo momento en qué punto está tu casa.",
+ aboutSign:"San Nicolás Reformas, S.L. — Vigo, Galicia",
+ filterLabel:"Filtrar la galería por categoría",filterAll:"Todas",filterKitchen:"Cocinas",filterBath:"Baños",filterLiving:"Interiores",filterFinishes:"Acabados",
+ galCount:"{n} fotografías",
+ gal10Title:"Cocina de madera y blanco",gal11Title:"Baño con luz natural",gal12Title:"Salón con carácter",gal13Title:"Salón luminoso",gal14Title:"Baño en madera",gal15Title:"Cocina abierta luminosa",
+ altGalKitchen2:"Cocina de madera clara y blanco con mucha luz natural",altGalBath3:"Bañera exenta junto a una ventana grande",altGalLiving2:"Salón elegante con sofás oscuros y cortinas largas",altGalLiving3:"Salón amplio y luminoso con sofá beige",altGalBath4:"Baño con mueble de madera, bañera exenta y ventana grande",altGalKitchen3:"Cocina blanca abierta con barra y taburetes"
 },
 pt:{
  docTitle:"San Nicolás Reformas, S.L. — Reformas em Vigo e em toda a Galiza",
@@ -213,7 +221,15 @@ pt:{
 
 
  finaleTitle:"A sua casa, renovada.",tourEntry:"A entrada",tourLiving:"A sala de estar",tourKitchen:"A cozinha",finaleText:"Diga-nos o que quer renovar e em que localidade fica a habitação. Preparamos-lhe um orçamento claro antes de começar.",
- quickActions:"Ações rápidas",waHello:"Olá, quero pedir um orçamento para uma reforma.",mailBody:"Olá, quero pedir um orçamento para uma reforma.\n\nTipo de trabalho:\nLocalidade:\nProjeto:"
+ quickActions:"Ações rápidas",waHello:"Olá, quero pedir um orçamento para uma reforma.",mailBody:"Olá, quero pedir um orçamento para uma reforma.\n\nTipo de trabalho:\nLocalidade:\nProjeto:",
+ aboutManifesto:"Uma reforma bem feita nota-se no que não se vê.",
+ aboutP1:"Na San Nicolás Reformas achamos que o acabamento começa muito antes da última demão de tinta: está na parede que fica direita, no chão que não soa a oco, no encontro que não precisa de silicone para se disfarçar. Por isso cuidamos da alvenaria e dos remates com a mesma atenção que a cozinha ou a casa de banho que se veem na fotografia final.",
+ aboutP2:"Trabalhamos a partir de Vigo para clientes particulares de toda a Galiza, sem intermediários: quando nos escreve no WhatsApp ou nos liga, fala diretamente connosco. Ouvimos o que quer conseguir, avaliamos o espaço, preparamos-lhe um orçamento claro antes de começar e ordenamos a obra por fases, para saber em todo o momento em que ponto está a sua casa.",
+ aboutSign:"San Nicolás Reformas, S.L. — Vigo, Galiza",
+ filterLabel:"Filtrar a galeria por categoria",filterAll:"Todas",filterKitchen:"Cozinhas",filterBath:"Casas de banho",filterLiving:"Interiores",filterFinishes:"Acabamentos",
+ galCount:"{n} fotografias",
+ gal10Title:"Cozinha de madeira e branco",gal11Title:"Casa de banho com luz natural",gal12Title:"Sala com caráter",gal13Title:"Sala luminosa",gal14Title:"Casa de banho em madeira",gal15Title:"Cozinha aberta luminosa",
+ altGalKitchen2:"Cozinha de madeira clara e branco com muita luz natural",altGalBath3:"Banheira independente junto a uma janela grande",altGalLiving2:"Sala elegante com sofás escuros e cortinas longas",altGalLiving3:"Sala ampla e luminosa com sofá bege",altGalBath4:"Casa de banho com móvel de madeira, banheira independente e janela grande",altGalKitchen3:"Cozinha branca aberta com bancada e bancos"
 },
 en:{
  docTitle:"San Nicolás Reformas, S.L. — Home renovations in Vigo and across Galicia",
@@ -320,7 +336,15 @@ en:{
 
 
  finaleTitle:"Your home, renewed.",tourEntry:"The entrance",tourLiving:"The living room",tourKitchen:"The kitchen",finaleText:"Tell us what you want to renovate and which town the property is in. We will prepare a clear quote before starting.",
- quickActions:"Quick actions",waHello:"Hello, I would like a quote for a renovation.",mailBody:"Hello, I would like a quote for a renovation.\n\nType of work:\nTown:\nProject:"
+ quickActions:"Quick actions",waHello:"Hello, I would like a quote for a renovation.",mailBody:"Hello, I would like a quote for a renovation.\n\nType of work:\nTown:\nProject:",
+ aboutManifesto:"A well-made renovation shows in what you cannot see.",
+ aboutP1:"At San Nicolás Reformas we believe the finish begins long before the last coat of paint: it is in the wall that ends up straight, the floor that does not sound hollow, the joint that needs no silicone to hide it. That is why we give masonry and finishing details the same attention as the kitchen or bathroom you see in the final photograph.",
+ aboutP2:"We work from Vigo for private clients across Galicia, with no middlemen: when you message us on WhatsApp or call us, you speak directly with us. We listen to what you want to achieve, assess the space, prepare a clear quote before starting and organise the work in phases, so you always know exactly where your home stands.",
+ aboutSign:"San Nicolás Reformas, S.L. — Vigo, Galicia",
+ filterLabel:"Filter the gallery by category",filterAll:"All",filterKitchen:"Kitchens",filterBath:"Bathrooms",filterLiving:"Interiors",filterFinishes:"Finishes",
+ galCount:"{n} photographs",
+ gal10Title:"Kitchen in wood and white",gal11Title:"Bathroom in natural light",gal12Title:"Living room with character",gal13Title:"Bright living room",gal14Title:"Bathroom in wood",gal15Title:"Bright open kitchen",
+ altGalKitchen2:"Kitchen in pale wood and white with plenty of natural light",altGalBath3:"Freestanding bath beside a large window",altGalLiving2:"Elegant living room with dark sofas and long curtains",altGalLiving3:"Spacious bright living room with a beige sofa",altGalBath4:"Bathroom with wooden vanity, freestanding bath and large window",altGalKitchen3:"Open white kitchen with breakfast bar and stools"
 }
 };
 var lang = "es";
@@ -354,48 +378,105 @@ function applyLang(next){
     a.href = "mailto:san.nicolas.sl@gmail.com?subject=" + encodeURIComponent(t("msgSubject")) +
       "&body=" + encodeURIComponent(t("mailBody"));
   });
+  updateGalCount();
   if(lightbox.open) renderLightbox();
 }
 document.querySelectorAll(".lang button").forEach(function(btn){
   btn.addEventListener("click", function(){ applyLang(btn.getAttribute("data-lang")); });
 });
 
-/* Galería / lightbox */
-var galButtons = Array.prototype.slice.call(document.querySelectorAll("#gal-grid .gal-item button"));
+/* Galería editorial: filtros por categoría + lightbox refinado */
+var galItems = Array.prototype.slice.call(document.querySelectorAll("#gal-grid .gal-item"));
+var galButtons = galItems.map(function(item){ return item.querySelector("button"); });
 var lightbox = document.getElementById("lightbox");
 var lbImg = document.getElementById("lb-img");
 var lbTitle = document.getElementById("lb-title");
+var lbCat = document.getElementById("lb-cat");
 var lbCounter = document.getElementById("lb-counter");
-var lbIndex = 0, lastTrigger = null;
+var lbIndex = 0, lastTrigger = null, galFilter = "all";
+var reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+function visibleGalButtons(){
+  return galButtons.filter(function(btn){
+    return !btn.closest(".gal-item").classList.contains("gal-hidden");
+  });
+}
+function updateGalCount(){
+  var el = document.getElementById("gal-count");
+  if(el) el.textContent = t("galCount").replace("{n}", visibleGalButtons().length);
+}
+function applyGalFilter(cat){
+  galFilter = cat;
+  document.querySelectorAll(".gal-filters button").forEach(function(btn){
+    btn.setAttribute("aria-pressed", btn.getAttribute("data-filter") === cat ? "true" : "false");
+  });
+  galItems.forEach(function(item){
+    var show = cat === "all" || item.getAttribute("data-cat") === cat;
+    if(show){
+      item.classList.remove("gal-hidden");
+      item.classList.add("in");
+      if(!reducedMotion.matches){
+        item.classList.remove("gal-enter");
+        void item.offsetWidth;
+        item.classList.add("gal-enter");
+      }
+    } else {
+      item.classList.add("gal-hidden");
+      item.classList.remove("gal-enter");
+    }
+  });
+  updateGalCount();
+}
+document.querySelectorAll(".gal-filters button").forEach(function(btn){
+  btn.addEventListener("click", function(){ applyGalFilter(btn.getAttribute("data-filter")); });
+});
 
 function renderLightbox(){
+  var list = visibleGalButtons();
+  if(!list.length) return;
+  lbIndex = ((lbIndex % list.length) + list.length) % list.length;
+  var btn = list[lbIndex];
+  var img = btn.querySelector("img");
   lbImg.classList.add("lb-swap");
   window.setTimeout(function(){ lbImg.classList.remove("lb-swap"); }, 60);
-  var btn = galButtons[lbIndex];
-  var img = btn.querySelector("img");
   lbImg.src = img.getAttribute("src");
   lbImg.alt = img.alt;
   lbTitle.textContent = t(btn.getAttribute("data-title-key"));
-  lbCounter.textContent = (lbIndex + 1) + " / " + galButtons.length;
+  if(lbCat) lbCat.textContent = t(btn.getAttribute("data-cat-key"));
+  lbCounter.textContent = (lbIndex + 1) + " / " + list.length;
+  /* Precarga de vecinas para transiciones suaves */
+  [1,-1].forEach(function(d){
+    var n = list[(lbIndex + d + list.length) % list.length];
+    if(n){ var pre = new Image(); pre.src = n.querySelector("img").getAttribute("src"); }
+  });
 }
-galButtons.forEach(function(btn, i){
+galButtons.forEach(function(btn){
   btn.addEventListener("click", function(){
-    lbIndex = i; lastTrigger = btn; renderLightbox();
+    lbIndex = visibleGalButtons().indexOf(btn);
+    lastTrigger = btn; renderLightbox();
     if(typeof lightbox.showModal === "function") lightbox.showModal();
   });
 });
+function lbStep(d){ lbIndex += d; renderLightbox(); }
 document.getElementById("lb-close").addEventListener("click", function(){ lightbox.close(); });
-document.getElementById("lb-prev").addEventListener("click", function(){
-  lbIndex = (lbIndex - 1 + galButtons.length) % galButtons.length; renderLightbox();
-});
-document.getElementById("lb-next").addEventListener("click", function(){
-  lbIndex = (lbIndex + 1) % galButtons.length; renderLightbox();
-});
+document.getElementById("lb-prev").addEventListener("click", function(){ lbStep(-1); });
+document.getElementById("lb-next").addEventListener("click", function(){ lbStep(1); });
 lightbox.addEventListener("click", function(ev){ if(ev.target === lightbox) lightbox.close(); });
 lightbox.addEventListener("keydown", function(ev){
-  if(ev.key === "ArrowLeft") document.getElementById("lb-prev").click();
-  if(ev.key === "ArrowRight") document.getElementById("lb-next").click();
+  if(ev.key === "ArrowLeft") lbStep(-1);
+  if(ev.key === "ArrowRight") lbStep(1);
 });
+/* Swipe táctil en el lightbox */
+var lbTouchX = null;
+lightbox.addEventListener("touchstart", function(ev){
+  lbTouchX = ev.changedTouches[0].clientX;
+}, {passive:true});
+lightbox.addEventListener("touchend", function(ev){
+  if(lbTouchX === null) return;
+  var dx = ev.changedTouches[0].clientX - lbTouchX;
+  lbTouchX = null;
+  if(Math.abs(dx) > 48) lbStep(dx < 0 ? 1 : -1);
+}, {passive:true});
 lightbox.addEventListener("close", function(){ if(lastTrigger) lastTrigger.focus(); });
 
 /* Botones de servicio: preseleccionan el formulario */
@@ -671,10 +752,10 @@ form.addEventListener("submit", function(ev){
   tag(".strip button", true);
   tag(".sec-head > div, .sec-head .intro");
   tag(".svc", true);
-  tag(".why-copy .kicker, .why-copy .intro, .why-cta");
+  tag(".why-copy .kicker, .why-copy .intro, .about-sign, .why-sub, .why-cta");
   tag(".why li", true);
   tag(".step", true);
-  tag(".gal-title, .gal-intro");
+  tag(".gal-title, .gal-intro, .gal-filters");
   tag(".gal-item", true);
   tag(".contact .kicker, .contact .intro, .area");
   tag(".contact-rows > *", true);

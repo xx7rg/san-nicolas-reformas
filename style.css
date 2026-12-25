@@ -544,3 +544,101 @@ dialog.legal-modal[open]{animation:lb-in .4s var(--ease)}
 .journey-open .tagline{margin-top:18px}
 .hero-cta{margin-top:28px}
 .hero-meta{margin-top:34px;padding-top:18px}
+
+/* ============================================================
+   Ronda editorial: identidade, galeria mosaico, sobre com
+   personalidade e ritmos diferentes entre secções.
+   ============================================================ */
+/* Palavra de fundo editorial (decorativa) */
+.gallery,.process-sec{position:relative;overflow:hidden}
+.gallery .wrap,.process-sec .wrap{position:relative;z-index:1}
+.bg-word{position:absolute;top:18px;right:-.5rem;z-index:0;font-size:clamp(5rem,14vw,12rem);font-weight:900;line-height:.9;letter-spacing:-.02em;text-transform:uppercase;color:transparent;-webkit-text-stroke:1px rgba(201,168,106,.28);pointer-events:none;user-select:none;white-space:nowrap}
+.bg-word-light{-webkit-text-stroke:1px rgba(92,102,80,.22)}
+/* Cabeçalhos assimétricos: título quebra a grelha */
+.sec-head{align-items:flex-start}
+.sec-head h2{font-size:clamp(2.6rem,5.4vw,4.3rem);line-height:.98}
+.sec-head .intro{margin-top:52px;border-left:2px solid var(--sand);padding-left:20px}
+/* Serviços: deslocamento editorial alternado (desktop) */
+@media (min-width:1101px){
+  .svc-grid{padding-bottom:44px}
+  .svc:nth-child(even){margin-top:44px}
+  .svc:nth-child(odd){margin-bottom:44px}
+}
+/* Sobre: manifesto tipográfico */
+.about-manifesto{font-size:clamp(2.3rem,4.6vw,3.9rem);line-height:1.02;max-width:14ch}
+.about-lead{font-size:1.12rem;color:#e6dfca}
+.why-copy .intro{margin-top:24px}
+.about-sign{display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;margin-top:34px;padding-top:22px;border-top:1px solid rgba(201,168,106,.45);font-size:.82rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--sand-soft)}
+.about-coords{color:rgba(244,239,226,.6);letter-spacing:.24em}
+.why-sub{margin-top:52px;font-size:1.5rem;font-weight:900;letter-spacing:-.01em}
+.why{margin-top:14px}
+.why li{grid-template-columns:52px 1fr;align-items:start}
+.why-num{font-size:1.3rem;font-weight:900;letter-spacing:.08em;color:var(--sand);line-height:1.2}
+.why h3{padding-top:3px}
+/* Processo: ritmo tipográfico, passos deslocados */
+.steps{margin-top:10px}
+.step .n{font-size:3.6rem;color:transparent;-webkit-text-stroke:1.5px var(--olive)}
+@media (min-width:1101px){
+  .steps{padding-bottom:36px}
+  .step:nth-child(even){margin-top:36px}
+}
+/* Galeria: cabeçalho assimétrico + filtros */
+.gal-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:26px 56px;margin-bottom:44px}
+.gal-kicker{justify-content:flex-start;margin-bottom:18px}
+.gal-kicker::after{display:none}
+.gal-title{justify-content:flex-start;text-align:left;gap:0}
+.gal-title::before,.gal-title::after{display:none}
+.gal-title h2{font-size:clamp(2.6rem,5.4vw,4.3rem);line-height:.98}
+.gal-intro{text-align:left;margin:18px 0 0;max-width:52ch}
+.gal-filters{display:flex;flex-wrap:wrap;gap:10px;padding-bottom:6px}
+.gal-filters button{font:inherit;font-weight:800;font-size:.86rem;letter-spacing:.06em;min-height:44px;padding:10px 20px;border-radius:999px;border:1px solid #cfc4a8;background:transparent;color:var(--olive-dark);cursor:pointer;transition:background .35s,color .35s,border-color .35s,transform .3s var(--ease)}
+.gal-filters button:hover{border-color:var(--sand);transform:translateY(-2px)}
+.gal-filters button:active{transform:scale(.97)}
+.gal-filters button[aria-pressed="true"]{background:var(--graphite);border-color:var(--graphite);color:var(--sand-soft)}
+/* Mosaico editorial assimétrico */
+.gal-grid{grid-template-columns:repeat(12,1fr);grid-auto-rows:clamp(170px,19vw,272px);grid-auto-flow:dense;gap:16px}
+.gal-item{min-height:0}
+.gal-item button{height:100%}
+.gal-item img{height:100%;aspect-ratio:auto}
+.g-wide{grid-column:span 8;grid-row:span 2}
+.g-tall{grid-column:span 4;grid-row:span 2}
+.g-long{grid-column:span 8;grid-row:span 1}
+.g-half{grid-column:span 6;grid-row:span 1}
+.g-third{grid-column:span 4;grid-row:span 1}
+.gal-item img.crop-top{object-position:50% 18%}
+.gal-cat{letter-spacing:.18em}
+.gal-hidden{display:none!important}
+.gal-enter{animation:gal-in .65s var(--ease) both}
+@keyframes gal-in{from{opacity:0;transform:translateY(22px) scale(.985)}to{opacity:1;transform:none}}
+.gal-count{margin-top:22px;font-size:.82rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+.gal-count::before{content:"";display:inline-block;width:36px;height:1px;background:var(--sand);vertical-align:middle;margin-right:14px}
+/* Lightbox refinado */
+.lb-titles{flex:1;min-width:0}
+.lb-cat{font-size:.74rem;font-weight:800;letter-spacing:.24em;text-transform:uppercase;color:var(--sand);margin-top:3px}
+.lb figure img{border-radius:4px}
+.lb-foot{justify-content:space-between}
+@media (max-width:900px){
+  .gal-grid{grid-template-columns:repeat(2,1fr);grid-auto-rows:clamp(150px,42vw,230px);gap:12px}
+  .g-wide,.g-long{grid-column:span 2}
+  .g-half{grid-column:span 1}
+  .g-tall{grid-column:span 1;grid-row:span 2}
+  .g-third{grid-column:span 1}
+  .gal-item.g-third:last-child{grid-column:span 2}
+  .sec-head .intro{margin-top:6px}
+  .about-manifesto{max-width:16ch}
+  .bg-word{font-size:4.6rem;top:8px}
+}
+@media (max-width:600px){
+  .gal-filters{gap:8px}
+  .gal-filters button{padding:9px 15px;font-size:.82rem}
+  .gal-cap .gal-cat{display:block;font-size:.66rem}
+  .why li{grid-template-columns:44px 1fr}
+  .step .n{font-size:2.9rem}
+}
+@media (prefers-reduced-motion:reduce){
+  .gal-enter{animation:none}
+}
+/* Sobre: fotografia fixa enquanto o texto rola (desktop) */
+@media (min-width:901px){
+  .why-photo{position:sticky;top:var(--header-h);height:calc(100dvh - var(--header-h));min-height:0;align-self:start}
+}
