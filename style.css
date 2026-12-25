@@ -511,8 +511,6 @@ dialog.legal-modal[open]{animation:lb-in .4s var(--ease)}
 .journey-open .kicker{font-size:.84rem;letter-spacing:.3em}
 .journey-open h1{font-size:clamp(3.6rem,8.4vw,7.5rem);letter-spacing:-.018em;line-height:.94}
 .journey-open h1 .gold{letter-spacing:.012em}
-.hero-coords{margin-top:26px;display:flex;align-items:center;gap:16px;font-size:.78rem;font-weight:800;letter-spacing:.3em;text-transform:uppercase;color:var(--sand-soft);text-shadow:0 1px 10px rgba(0,0,0,.55)}
-.hero-coords::before{content:"";width:64px;height:1px;background:var(--sand);flex:none}
 .journey-open .tagline{margin-top:22px;letter-spacing:-.01em}
 .journey-open .lead{border-left:2px solid rgba(201,168,106,.75);padding-left:18px}
 .hero-meta{letter-spacing:.02em}
@@ -530,16 +528,13 @@ dialog.legal-modal[open]{animation:lb-in .4s var(--ease)}
 .provinces span{letter-spacing:.06em;text-transform:uppercase;font-size:.78rem}
 @media (max-width:900px){
   .journey-open h1{font-size:3.4rem}
-  .hero-coords{margin-top:18px;font-size:.68rem;letter-spacing:.22em}
-  .hero-coords::before{width:40px}
-  .journey-open .lead{padding-left:14px}
+      .journey-open .lead{padding-left:14px}
 }
 @media (max-width:600px){.journey-open h1{font-size:2.75rem}}
-@media (max-width:380px){.journey-open h1{font-size:2.35rem}.hero-coords{letter-spacing:.16em}}
+@media (max-width:380px){.journey-open h1{font-size:2.35rem}}
 @media (min-width:1920px){.journey-open h1{font-size:8.2rem}}
 .journey-open{padding-bottom:96px}
 .journey-open h1{margin-top:18px}
-.hero-coords{margin-top:20px}
 .journey-open .tagline{margin-top:18px}
 .hero-cta{margin-top:28px}
 .hero-meta{margin-top:34px;padding-top:18px}
@@ -548,11 +543,8 @@ dialog.legal-modal[open]{animation:lb-in .4s var(--ease)}
    Ronda editorial: identidade, galeria mosaico, sobre com
    personalidade e ritmos diferentes entre secções.
    ============================================================ */
-/* Palavra de fundo editorial (decorativa) */
 .gallery,.process-sec{position:relative;overflow:hidden}
 .gallery .wrap,.process-sec .wrap{position:relative;z-index:1}
-.bg-word{position:absolute;top:18px;right:-.5rem;z-index:0;font-size:clamp(5rem,14vw,12rem);font-weight:900;line-height:.9;letter-spacing:-.02em;text-transform:uppercase;color:transparent;-webkit-text-stroke:1px rgba(201,168,106,.28);pointer-events:none;user-select:none;white-space:nowrap}
-.bg-word-light{-webkit-text-stroke:1px rgba(92,102,80,.22)}
 /* Cabeçalhos assimétricos: título quebra a grelha */
 .sec-head{align-items:flex-start}
 .sec-head h2{font-size:clamp(2.6rem,5.4vw,4.3rem);line-height:.98}
@@ -568,7 +560,6 @@ dialog.legal-modal[open]{animation:lb-in .4s var(--ease)}
 .about-lead{font-size:1.12rem;color:#e6dfca}
 .why-copy .intro{margin-top:24px}
 .about-sign{display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;margin-top:34px;padding-top:22px;border-top:1px solid rgba(201,168,106,.45);font-size:.82rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--sand-soft)}
-.about-coords{color:rgba(244,239,226,.6);letter-spacing:.24em}
 .why-sub{margin-top:52px;font-size:1.5rem;font-weight:900;letter-spacing:-.01em}
 .why{margin-top:14px}
 .why li{grid-template-columns:52px 1fr;align-items:start}
@@ -625,8 +616,7 @@ dialog.legal-modal[open]{animation:lb-in .4s var(--ease)}
   .gal-item.g-third:last-child{grid-column:span 2}
   .sec-head .intro{margin-top:6px}
   .about-manifesto{max-width:16ch}
-  .bg-word{font-size:4.6rem;top:8px}
-}
+  }
 @media (max-width:600px){
   .gal-filters{gap:8px}
   .gal-filters button{padding:9px 15px;font-size:.82rem}
@@ -641,3 +631,108 @@ dialog.legal-modal[open]{animation:lb-in .4s var(--ease)}
 @media (min-width:901px){
   .why-photo{position:sticky;top:var(--header-h);height:calc(100dvh - var(--header-h));min-height:0;align-self:start}
 }
+
+/* ============================================================
+   MODERNIDADE — linguagem contemporânea, sem ornamento de
+   template: sem coordenadas, sem palavras outline, sem réguas
+   repetidas. Fotografia forte, tipografia precisa, espaço.
+   ============================================================ */
+:root{--ivory:#f4f1ea;--paper:#fffdf8;--line:#ddd6c6;--graphite:#191d1a;--graphite-2:#111512;--olive-deep:#171b18}
+body{background:var(--ivory)}
+header{background:#111512;border-bottom:0}
+.kicker{letter-spacing:.18em;font-weight:700;font-size:.76rem}
+.kicker::before{display:none}
+.js-motion .kicker::before{transform:none}
+.btn{border-radius:999px}
+.btn::before{display:none}
+.btn:hover{transform:translateY(-1px);box-shadow:0 10px 24px rgba(17,21,18,.18)}
+section{padding:118px 0}
+
+/* Hero: fotografia dominante, composição assimétrica */
+.journey-shade{background:linear-gradient(90deg,rgba(12,15,13,.84) 0%,rgba(12,15,13,.52) 52%,rgba(12,15,13,.1) 84%),linear-gradient(180deg,rgba(12,15,13,.3),transparent 30%,transparent 62%,rgba(12,15,13,.55))}
+.journey-open .lead{border-left:0;padding-left:0}
+.journey-open .kicker{letter-spacing:.2em}
+@media (min-width:901px){
+  .journey-open{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(300px,.75fr);grid-template-areas:"kicker kicker" "title tag" "title lead" "title cta" "meta meta";align-content:end;column-gap:72px;padding-bottom:104px}
+  .journey-open .kicker{grid-area:kicker;margin-bottom:26px}
+  .journey-open h1{grid-area:title;align-self:end;margin:0;font-size:clamp(4.2rem,8.6vw,8rem);line-height:.92;letter-spacing:-.025em}
+  .journey-open .tagline{grid-area:tag;align-self:end;margin:0;font-size:clamp(1.5rem,2.2vw,2rem);max-width:17ch}
+  .journey-open .lead{grid-area:lead;margin-top:16px;max-width:44ch}
+  .journey-open .hero-cta{grid-area:cta;margin-top:26px}
+  .hero-meta{grid-area:meta;max-width:none;margin-top:52px}
+  .journey-finale h2{font-size:clamp(3.4rem,6.8vw,6.2rem);letter-spacing:-.025em}
+}
+@media (max-width:900px){
+  .journey-open h1{letter-spacing:-.02em}
+  section{padding:80px 0}
+}
+
+/* Franja de serviços: banda clara e plana */
+.strip{background:var(--paper);color:var(--ink);border-bottom:1px solid var(--line)}
+.strip button{border-left:1px solid var(--line)}
+.strip button:hover{background:#f1ecdf}
+.strip svg{color:var(--olive-dark);width:38px;height:38px}
+.strip span{font-weight:700}
+@media (max-width:900px){.strip button{border-top:1px solid var(--line)}}
+
+/* Cabeçalhos de secção: limpos, sem régua nem ornamento */
+.sec-head{border-bottom:0;padding-bottom:0;margin-bottom:60px;align-items:flex-end}
+.sec-head h2{font-size:clamp(2.7rem,5.2vw,4.4rem);letter-spacing:-.025em;line-height:.98;margin-top:14px}
+.sec-head .intro{margin-top:0;border-left:0;padding-left:0;font-size:1.06rem}
+.gal-title h2{font-size:clamp(2.7rem,5.2vw,4.4rem);letter-spacing:-.025em}
+
+/* Serviços: cartões planos, fotografia primeiro */
+#servicios{background:var(--ivory)}
+.svc{border-radius:2px;box-shadow:none;background:var(--paper)}
+.svc:hover{transform:none;box-shadow:none;border-color:#c8bfa5}
+.svc figure::after{display:none}
+.svc-arrow{background:#fff;color:var(--graphite);width:44px;height:44px}
+.svc .num{display:block;font-size:.8rem;letter-spacing:.14em;color:var(--olive)}
+.svc .num::after{display:none}
+.svc h3{letter-spacing:-.02em}
+.svc-dark{background:var(--graphite);border-color:var(--graphite)}
+.svc-olive{background:#2e362c;border-color:#2e362c}
+.services-note{border-top:1px solid var(--line)}
+
+/* Sobre: bloco tipográfico escuro, manifesto em destaque */
+.why-sec{background:var(--olive-deep)}
+.about-manifesto{font-size:clamp(2.6rem,4.8vw,4.2rem);letter-spacing:-.025em;line-height:1;max-width:13ch}
+.about-lead{font-size:1.16rem;line-height:1.65}
+.why-copy .intro{line-height:1.65}
+.about-sign{border-top:1px solid rgba(244,239,226,.22);letter-spacing:.12em}
+.why-num{font-size:.95rem;letter-spacing:.1em}
+.why li{border-top:1px solid rgba(244,239,226,.14)}
+.why li:hover{border-top-color:rgba(201,168,106,.55)}
+
+/* Processo: números sólidos, ritmo informativo */
+.process-sec{background:var(--paper)}
+.step{border-top:1px solid var(--line)}
+.step::before{background:var(--graphite);width:100%;height:1px;top:-1px}
+.js-motion .step::before{transform:scaleX(0)}
+.js-motion .step.in::before{transform:scaleX(1)}
+.step .n{font-size:2.4rem;color:var(--graphite);-webkit-text-stroke:0;letter-spacing:-.02em}
+.step h3{letter-spacing:-.01em}
+
+/* Galeria: filtros editoriais sublinhados, mosaico limpo */
+.gallery{background:var(--ivory);border-top:0}
+.gal-filters{gap:26px}
+.gal-filters button{border:0;border-bottom:2px solid transparent;border-radius:0;padding:10px 2px;min-height:44px;font-size:.92rem;letter-spacing:.02em;color:var(--muted)}
+.gal-filters button:hover{border-bottom-color:#c8bfa5;transform:none;color:var(--ink)}
+.gal-filters button[aria-pressed="true"]{background:transparent;border-bottom-color:var(--graphite);color:var(--graphite)}
+.gal-item button{border-radius:2px}
+.gal-cap{background:linear-gradient(transparent,rgba(14,17,15,.78));padding:40px 18px 15px}
+.gal-count{letter-spacing:.14em;font-size:.78rem}
+.gal-count::before{display:none}
+.lb figure img{border-radius:2px}
+
+/* Contacto/formulário: plano e preciso */
+form{border-radius:2px;border-top:0;box-shadow:0 28px 60px rgba(0,0,0,.34)}
+.form-group{letter-spacing:.16em}
+input[type=text],input[type=tel],input[type=email],select,textarea{border-radius:2px;background:#fff}
+.provinces span{border-radius:999px;letter-spacing:.04em;text-transform:none;font-size:.86rem}
+.contact h2{letter-spacing:-.025em}
+footer{background:#0e110f}
+.foot-final{border-top:1px solid rgba(244,239,226,.16)}
+.foot-final-credit{border-top:1px solid rgba(244,239,226,.16)}
+dialog.legal-modal{border-radius:2px;border-top:0}
+@media (max-width:600px){.gal-filters{gap:18px}.gal-filters button{font-size:.88rem;padding:10px 1px}}
