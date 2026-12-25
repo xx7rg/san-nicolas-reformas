@@ -240,4 +240,9 @@ Decisões do projeto que devem ser respeitadas em qualquer edição:
 
 ---
 
-**© 2026 x7rG ENTERPRISE™** — Todos os direitos reservados.
+<p align="center"><strong>© 2026 x7rG ENTERPRISE™</strong> — Todos os direitos reservados.</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/rgds"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.instagram.com/_7ragnar/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white" alt="Instagram"></a>
+</p>
