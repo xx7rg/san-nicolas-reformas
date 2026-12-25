@@ -9,7 +9,7 @@ Idioma principal: espanhol, com português e inglês no seletor ES | PT | EN.
 index.html      página principal (conteúdo e textos)
 style.css       estilos (visual grafite / areia / marfim / verde-oliva)
 script.js       idiomas ES/PT/EN, menu, galeria e formulário de orçamento
-assets/         fotografias reais (galeria ilustrativa) + vídeo do tour da abertura (tour-casa.mp4) e poster
+assets/         fotografias reais + vídeo do tour da abertura (tour-casa.mp4) e poster
 README.md       este ficheiro
 ```
 
@@ -50,14 +50,12 @@ GitHub Pages não o altera.
 
 ## Notas
 
-- As fotografias da galeria são reais e estão identificadas no site como imagens
-  ilustrativas, não como obras da empresa. Para usar fotos de obras verdadeiras,
+- As fotografias da galeria são reais. Para usar fotos de obras verdadeiras,
   substitua os ficheiros em `assets/` mantendo os mesmos nomes, ou atualize os
   caminhos no `index.html`.
 - A abertura é um vídeo (casa ao entardecer, entrada pela porta e tour pelo
   interior) controlado apenas pelo scroll: rolar avança, rolar para trás
-  inverte. Está identificado no site como «Vídeo ilustrativo». Para o
-  scrubbing funcionar bem localmente, use o Live Server ou outro servidor
+  inverte. Para o scrubbing funcionar bem localmente, use o Live Server ou outro servidor
   com suporte a pedidos Range; abrir o ficheiro diretamente pode limitar
   os saltos do vídeo em alguns navegadores.
 - O formulário de orçamento prepara a mensagem para WhatsApp/email; não há

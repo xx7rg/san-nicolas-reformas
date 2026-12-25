@@ -36,7 +36,6 @@ es:{
  altSpecific:"Trabajador pintando una pared con rodillo",
  svcCta:"Pedir presupuesto de este servicio →",
  servicesNote:"¿No sabes en qué servicio encaja tu proyecto? Escríbenos y lo vemos contigo.",
- illustrative:"Fotografía ilustrativa",illustrativePlural:"Fotografías ilustrativas",
  secAboutIndex:"Sobre nosotros",secAboutTitle:"Una empresa de Vigo, trato directo",
  secAboutIntro:"San Nicolás Reformas, S.L. trabaja para clientes particulares en Vigo y en el resto de Galicia. Cuando nos llamas o nos escribes, hablas directamente con nosotros: te escuchamos, vemos tu caso y te preparamos un presupuesto claro antes de empezar.",
  altAbout:"Manos colocando una baldosa sobre el adhesivo durante una reforma",
@@ -54,15 +53,13 @@ es:{
  step4:"Planificación",step4Text:"Acordamos contigo cómo se organizarán los trabajos y en qué orden se harán.",
  step5:"Ejecución y entrega",step5Text:"Hacemos el trabajo y te lo entregamos terminado, revisando el acabado contigo.",
  secGalleryIndex:"Galería",secGalleryTitle:"Inspiración para tu reforma",
- secGalleryIntro:"Fotografías ilustrativas de ambientes, materiales y acabados posibles, para que imagines cómo puede quedar tu casa. No son obras de la empresa. Pulsa una foto para verla más grande.",
+ secGalleryIntro:"Ambientes, materiales y acabados que inspiran cada proyecto. Pulsa una foto para verla más grande.",
  expand:"Ampliar",
  gal1Title:"Cocina con isla",gal2Title:"Enlucido de paredes",gal3Title:"Baño con bañera exenta",gal4Title:"Pintura de paredes",
  gal5Title:"Salón",gal6Title:"Colocación de suelo",gal7Title:"Detalle de baño",gal8Title:"Cocina abierta al comedor",gal9Title:"Vigo y su ría",
  altGalBath:"Baño con bañera exenta y doble lavabo",
  altGalBath2:"Detalle de un baño con lavabo y espejo",
  altGalVigo:"Puerto y ría de Vigo con las islas Cíes al fondo",
- galleryNote:"Nota: estas fotografías son ilustrativas, para mostrar ambientes, materiales y acabados posibles. No corresponden a obras realizadas por San Nicolás Reformas. Cuando tengamos fotos de nuestros trabajos terminados, las publicaremos aquí.",
- galleryNoteShort:"Fotografía ilustrativa; no es una obra de la empresa.",
  lightboxLabel:"Foto ampliada de la galería",close:"Cerrar",prev:"Anterior",next:"Siguiente",
  secContactIndex:"Contacto",secContactTitle:"Pídenos presupuesto",
  secContactIntro:"Llámanos, escríbenos por WhatsApp o por correo, o rellena el formulario. Cuéntanos qué quieres renovar y en qué localidad está la vivienda.",
@@ -84,7 +81,7 @@ es:{
  msgHello:"Hola, soy {name}. Quiero pedir presupuesto para una reforma.",
  msgService:"Tipo de trabajo",msgTown:"Localidad",msgPhone:"Teléfono",msgEmail:"Correo",msgProject:"Proyecto",
  footServices:"Reformas en Vigo y en toda Galicia",
- footPhotos:"Fotografías de interiores: Pexels (Max Vakhtbovych, Roshan Patel), Unsplash y Pxhere. Son imágenes ilustrativas, no obras de la empresa.",
+ footPhotos:"Fotografías de interiores: Pexels (Max Vakhtbovych, Roshan Patel), Unsplash y Pxhere.",
  footProto:"Versión para aprobación, pendiente de publicación en www.san-nicolasreformas.com",
  ctaShort:"Presupuesto",ctaHero:"Solicita tu presupuesto",heroTagline:"Transformamos tu vivienda, mejoramos tu día a día",strip1:"Reformas integrales",strip2:"Cocinas y baños",strip3:"Albañilería y acabados",strip4:"Rehabilitación de inmuebles",strip5:"Trabajos específicos",whyTitle:"¿Por qué elegirnos?",whyCta:"Habla con nosotros",talkTitle:"¿Hablamos?",
  journeyLabel:"Presentación de San Nicolás Reformas",journeyScroll:"Desliza para descubrir",railWord:"Reforma",
@@ -93,7 +90,7 @@ es:{
 
 
 
- finaleTitle:"Tu casa, renovada.",tourEntry:"La entrada",tourLiving:"El salón",tourKitchen:"La cocina",illustrativeVideo:"Vídeo ilustrativo",finaleText:"Cuéntanos qué quieres renovar y en qué localidad está la vivienda. Te preparamos un presupuesto claro antes de empezar.",
+ finaleTitle:"Tu casa, renovada.",tourEntry:"La entrada",tourLiving:"El salón",tourKitchen:"La cocina",finaleText:"Cuéntanos qué quieres renovar y en qué localidad está la vivienda. Te preparamos un presupuesto claro antes de empezar.",
  quickActions:"Acciones rápidas",waHello:"Hola, quiero pedir presupuesto para una reforma.",mailBody:"Hola, quiero pedir presupuesto para una reforma.\n\nTipo de trabajo:\nLocalidad:\nProyecto:"
 },
 pt:{
@@ -131,7 +128,6 @@ pt:{
  altSpecific:"Trabalhador a pintar uma parede com rolo",
  svcCta:"Pedir orçamento deste serviço →",
  servicesNote:"Não sabe em que serviço encaixa o seu projeto? Escreva-nos e vemos consigo.",
- illustrative:"Fotografia ilustrativa",illustrativePlural:"Fotografias ilustrativas",
  secAboutIndex:"Sobre nós",secAboutTitle:"Uma empresa de Vigo, atendimento direto",
  secAboutIntro:"A San Nicolás Reformas, S.L. trabalha para clientes particulares em Vigo e no resto da Galiza. Quando nos liga ou escreve, fala diretamente connosco: ouvimo-lo, vemos o seu caso e preparamos-lhe um orçamento claro antes de começar.",
  altAbout:"Mãos a colocar um azulejo sobre o adesivo durante uma reforma",
@@ -149,15 +145,13 @@ pt:{
  step4:"Planeamento",step4Text:"Acordamos consigo como os trabalhos serão organizados e em que ordem serão feitos.",
  step5:"Execução e entrega",step5Text:"Fazemos o trabalho e entregamo-lo terminado, revendo o acabamento consigo.",
  secGalleryIndex:"Galeria",secGalleryTitle:"Inspiração para a sua reforma",
- secGalleryIntro:"Fotografias ilustrativas de ambientes, materiais e acabamentos possíveis, para imaginar como pode ficar a sua casa. Não são obras da empresa. Toque numa foto para a ver maior.",
+ secGalleryIntro:"Ambientes, materiais e acabamentos que inspiram cada projeto. Toque numa foto para a ver maior.",
  expand:"Ampliar",
  gal1Title:"Cozinha com ilha",gal2Title:"Reboco de paredes",gal3Title:"Casa de banho com banheira independente",gal4Title:"Pintura de paredes",
  gal5Title:"Sala de estar",gal6Title:"Colocação de pavimento",gal7Title:"Detalhe de casa de banho",gal8Title:"Cozinha aberta para a sala de jantar",gal9Title:"Vigo e a sua ria",
  altGalBath:"Casa de banho com banheira independente e lavatório duplo",
  altGalBath2:"Detalhe de uma casa de banho com lavatório e espelho",
  altGalVigo:"Porto e ria de Vigo com as ilhas Cíes ao fundo",
- galleryNote:"Nota: estas fotografias são ilustrativas, para mostrar ambientes, materiais e acabamentos possíveis. Não correspondem a obras realizadas pela San Nicolás Reformas. Quando tivermos fotos dos nossos trabalhos terminados, publicamo-las aqui.",
- galleryNoteShort:"Fotografia ilustrativa; não é uma obra da empresa.",
  lightboxLabel:"Foto ampliada da galeria",close:"Fechar",prev:"Anterior",next:"Seguinte",
  secContactIndex:"Contacto",secContactTitle:"Peça-nos um orçamento",
  secContactIntro:"Ligue-nos, escreva-nos por WhatsApp ou por email, ou preencha o formulário. Diga-nos o que quer renovar e em que localidade fica a habitação.",
@@ -179,7 +173,7 @@ pt:{
  msgHello:"Olá, sou {name}. Quero pedir um orçamento para uma reforma.",
  msgService:"Tipo de trabalho",msgTown:"Localidade",msgPhone:"Telefone",msgEmail:"Email",msgProject:"Projeto",
  footServices:"Reformas em Vigo e em toda a Galiza",
- footPhotos:"Fotografias de interiores: Pexels (Max Vakhtbovych, Roshan Patel), Unsplash e Pxhere. São imagens ilustrativas, não obras da empresa.",
+ footPhotos:"Fotografias de interiores: Pexels (Max Vakhtbovych, Roshan Patel), Unsplash e Pxhere.",
  footProto:"Versão para aprovação, pendente de publicação em www.san-nicolasreformas.com",
  ctaShort:"Orçamento",ctaHero:"Peça o seu orçamento",heroTagline:"Transformamos a sua casa, melhoramos o seu dia a dia",strip1:"Reformas integrais",strip2:"Cozinhas e casas de banho",strip3:"Alvenaria e acabamentos",strip4:"Reabilitação de imóveis",strip5:"Trabalhos específicos",whyTitle:"Porquê escolher-nos?",whyCta:"Fale connosco",talkTitle:"Falamos?",
  journeyLabel:"Apresentação da San Nicolás Reformas",journeyScroll:"Deslize para descobrir",railWord:"Reforma",
@@ -188,7 +182,7 @@ pt:{
 
 
 
- finaleTitle:"A sua casa, renovada.",tourEntry:"A entrada",tourLiving:"A sala de estar",tourKitchen:"A cozinha",illustrativeVideo:"Vídeo ilustrativo",finaleText:"Diga-nos o que quer renovar e em que localidade fica a habitação. Preparamos-lhe um orçamento claro antes de começar.",
+ finaleTitle:"A sua casa, renovada.",tourEntry:"A entrada",tourLiving:"A sala de estar",tourKitchen:"A cozinha",finaleText:"Diga-nos o que quer renovar e em que localidade fica a habitação. Preparamos-lhe um orçamento claro antes de começar.",
  quickActions:"Ações rápidas",waHello:"Olá, quero pedir um orçamento para uma reforma.",mailBody:"Olá, quero pedir um orçamento para uma reforma.\n\nTipo de trabalho:\nLocalidade:\nProjeto:"
 },
 en:{
@@ -226,7 +220,6 @@ en:{
  altSpecific:"Worker painting a wall with a roller",
  svcCta:"Request a quote for this service →",
  servicesNote:"Not sure which service fits your project? Write to us and we will look at it with you.",
- illustrative:"Illustrative photograph",illustrativePlural:"Illustrative photographs",
  secAboutIndex:"About us",secAboutTitle:"A Vigo company you deal with directly",
  secAboutIntro:"San Nicolás Reformas, S.L. works for private clients in Vigo and the rest of Galicia. When you call or write to us, you speak directly with us: we listen, look at your case and prepare a clear quote before starting.",
  altAbout:"Hands setting a tile onto adhesive during a renovation",
@@ -244,15 +237,13 @@ en:{
  step4:"Planning",step4Text:"We agree with you how the work will be organised and in what order.",
  step5:"Work and handover",step5Text:"We do the work and hand it over finished, checking the finish with you.",
  secGalleryIndex:"Gallery",secGalleryTitle:"Inspiration for your renovation",
- secGalleryIntro:"Illustrative photographs of possible rooms, materials and finishes, so you can picture how your home could look. They are not work by the company. Tap a photo to see it larger.",
+ secGalleryIntro:"Rooms, materials and finishes that inspire every project. Tap a photo to see it larger.",
  expand:"Enlarge",
  gal1Title:"Kitchen with island",gal2Title:"Wall plastering",gal3Title:"Bathroom with freestanding bath",gal4Title:"Wall painting",
  gal5Title:"Living room",gal6Title:"Floor tiling",gal7Title:"Bathroom detail",gal8Title:"Open-plan kitchen and dining",gal9Title:"Vigo and its estuary",
  altGalBath:"Bathroom with freestanding bath and double basin",
  altGalBath2:"Detail of a bathroom with basin and mirror",
  altGalVigo:"Vigo harbour and estuary with the Cíes Islands behind",
- galleryNote:"Note: these photographs are illustrative, showing possible rooms, materials and finishes. They are not work carried out by San Nicolás Reformas. When we have photos of our finished jobs, we will publish them here.",
- galleryNoteShort:"Illustrative photograph; not work by the company.",
  lightboxLabel:"Enlarged gallery photo",close:"Close",prev:"Previous",next:"Next",
  secContactIndex:"Contact",secContactTitle:"Ask us for a quote",
  secContactIntro:"Call us, message us on WhatsApp or by email, or fill in the form. Tell us what you want to renovate and which town the property is in.",
@@ -274,7 +265,7 @@ en:{
  msgHello:"Hello, I am {name}. I would like a quote for a renovation.",
  msgService:"Type of work",msgTown:"Town",msgPhone:"Phone",msgEmail:"Email",msgProject:"Project",
  footServices:"Renovations in Vigo and across Galicia",
- footPhotos:"Interior photographs: Pexels (Max Vakhtbovych, Roshan Patel), Unsplash and Pxhere. They are illustrative images, not work by the company.",
+ footPhotos:"Interior photographs: Pexels (Max Vakhtbovych, Roshan Patel), Unsplash and Pxhere.",
  footProto:"Version for approval, pending publication at www.san-nicolasreformas.com",
  ctaShort:"Get a quote",ctaHero:"Request your quote",heroTagline:"We transform your home and improve your everyday life",strip1:"Full renovations",strip2:"Kitchens and bathrooms",strip3:"Masonry and finishes",strip4:"Property rehabilitation",strip5:"Specific jobs",whyTitle:"Why choose us?",whyCta:"Talk to us",talkTitle:"Shall we talk?",
  journeyLabel:"San Nicolás Reformas introduction",journeyScroll:"Scroll to discover",railWord:"Renovation",
@@ -283,7 +274,7 @@ en:{
 
 
 
- finaleTitle:"Your home, renewed.",tourEntry:"The entrance",tourLiving:"The living room",tourKitchen:"The kitchen",illustrativeVideo:"Illustrative video",finaleText:"Tell us what you want to renovate and which town the property is in. We will prepare a clear quote before starting.",
+ finaleTitle:"Your home, renewed.",tourEntry:"The entrance",tourLiving:"The living room",tourKitchen:"The kitchen",finaleText:"Tell us what you want to renovate and which town the property is in. We will prepare a clear quote before starting.",
  quickActions:"Quick actions",waHello:"Hello, I would like a quote for a renovation.",mailBody:"Hello, I would like a quote for a renovation.\n\nType of work:\nTown:\nProject:"
 }
 };

@@ -90,7 +90,6 @@ html,body{overflow-x:clip}
 .rail-dot{position:absolute;left:50%;top:0;width:13px;height:13px;border-radius:50%;background:#fff;transform:translate(-50%,-50%);box-shadow:0 0 0 4px rgba(201,168,106,.45),0 0 16px rgba(255,255,255,.75)}
 .rail-word{writing-mode:vertical-rl;font-size:.72rem;font-weight:800;letter-spacing:.3em;text-transform:uppercase;color:rgba(244,239,226,.75);text-shadow:0 1px 8px rgba(0,0,0,.6)}
 
-.journey-illustrative{position:absolute;z-index:11;right:34px;bottom:34px;font-size:.76rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:rgba(244,239,226,.85);background:rgba(18,22,19,.45);padding:5px 12px;border-radius:999px;pointer-events:none}
 .tour-progress{position:absolute;z-index:11;left:0;right:0;bottom:0;height:3px;background:rgba(244,239,226,.22);pointer-events:none}
 .tour-progress span{display:block;height:100%;width:0;background:var(--sand)}
 
@@ -113,7 +112,6 @@ html,body{overflow-x:clip}
   .journey-finale{padding-top:20px;padding-bottom:178px;justify-content:flex-end}
   .journey-rail{right:14px;top:58%;height:min(30svh,280px)}
   .rail-label{display:none}
-  .journey-illustrative{right:16px;top:14px;bottom:auto;font-size:.68rem}
   .journey-hint{bottom:118px}
 }
 @media (max-width:600px){
@@ -171,7 +169,6 @@ section{padding:104px 0}
 .why-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
 .why-photo{position:relative;min-height:640px}
 .why-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.why-photo figcaption{position:absolute;left:22px;bottom:18px;z-index:2;font-size:.8rem;color:#fff;background:rgba(18,22,19,.62);padding:5px 12px;border-radius:999px}
 .why-copy{padding:clamp(56px,7vw,104px) clamp(28px,5.5vw,88px)}
 .why-copy h2{font-size:clamp(2.1rem,3.8vw,3.1rem);font-weight:900;margin-top:16px;text-wrap:balance}
 .why-copy .intro{color:var(--on-dark-muted);margin-top:20px;font-size:1.04rem;max-width:54ch}
@@ -203,7 +200,6 @@ section{padding:104px 0}
 .gal-cap{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:34px 16px 13px;background:linear-gradient(transparent,rgba(16,20,17,.82));color:#fff}
 .gal-cap strong{font-size:.98rem}
 .gal-cap span{font-size:.78rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--sand-soft)}
-.gallery-note{margin-top:34px;text-align:center;color:var(--muted);font-size:.92rem;max-width:80ch;margin-inline:auto}
 
 /* ---------- Contacto: banda oscura + formulario ---------- */
 .contact{background:var(--graphite-2);color:var(--on-dark);position:relative;overflow:hidden}
@@ -265,8 +261,7 @@ dialog.lightbox::backdrop{background:rgba(14,17,15,.95)}
 .lb-btn svg{width:20px;height:20px}
 .lb figure{margin:0}
 .lb figure img{width:100%;max-height:72svh;object-fit:contain;background:#101312}
-.lb-foot{display:flex;align-items:center;gap:14px;padding:14px 2px}
-.lb-foot p{color:var(--on-dark-muted);font-size:.9rem;margin-right:auto}
+.lb-foot{display:flex;align-items:center;justify-content:flex-end;gap:14px;padding:14px 2px}
 
 .mobile-bar{display:none}
 @media (max-width:1100px){
@@ -316,7 +311,6 @@ dialog.lightbox::backdrop{background:rgba(14,17,15,.95)}
   section{padding:128px 0}
   .tour-label{left:max(40px,calc((100vw - 1500px)/2 + 40px))}
   .journey-rail{right:48px}
-  .journey-illustrative{right:48px}
 }
 @media (min-width:2560px){
   html{font-size:20px}
@@ -326,7 +320,6 @@ dialog.lightbox::backdrop{background:rgba(14,17,15,.95)}
 /* ---------- Telemóveis estreitos ---------- */
 @media (max-width:600px){
   .nav-mobile a{font-size:.74rem;letter-spacing:0;padding:12px 0}
-  .journey-illustrative{font-size:.62rem;padding:4px 9px;top:10px;right:12px}
 }
 @media (max-width:380px){
   .header-in{gap:6px}
